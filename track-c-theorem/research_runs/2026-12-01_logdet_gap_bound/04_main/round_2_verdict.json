@@ -1,0 +1,18 @@
+{
+  "tested_cases": 266,
+  "counterexamples_found": 0,
+  "worst_counterexample": null,
+  "tightness_ok": false,
+  "no_equality_reason": null,
+  "by_category": {
+    "extreme": 42,
+    "singular": 119,
+    "equality": 42,
+    "typical": 63
+  },
+  "coverage_missing": [],
+  "logic_sound": true,
+  "scope_realistic": true,
+  "non_trivial": true,
+  "fatal_flaws": []
+}

@@ -1,0 +1,46 @@
+## Known Results
+
+| 진술 | 상태 | 가정 | 출처 | 연도 | 찾은 조사자 수 | 확인 상태 |
+|---|---|---|---|---|---|---|
+| trace 무관 최적 상계: $G(A) \le \log S(M/m)$, 여기서 $S(h) = \frac{h^{1/(h-1)}}{e \log(h^{1/(h-1)})}$. 가중 AM-GM 부등식의 trace 무관 최적 상수임. | 증명됨 | $\lambda_i \in [m, M]$, $0 < m < M$ | Specht (*Math. Z.* 74, 91-98); Simić (*JIPAM* 10(2), Art. 60, 정리 2.1, 2.3); Furuichi, Yanagi, Moradi (*J. Math. Inequal.* 17(2), 447-457, DOI: 10.7153/jmi-2023-17-30, arXiv:2110.06493, 식 1.2) | 1960 / 2009 / 2023 | 3 (문헌별 각 1) | 확인됨 (Simić, Furuichi 외 본문 및 검색 교차 확인; Specht 1960 원문은 미확인) |
+| 1차 모멘트(trace) 최적 상계: $t = \frac{\mu - m}{M - m}$일 때 $G(A) \le B_\mu := \log\mu - (1-t)\log m - t\log M$. 등호는 모든 고유값이 $\{m, M\}$에만 놓일 때($nt \in \mathbb{Z}$) 성립. | 증명됨 | $\lambda_i \in [m, M]$, $\frac{1}{n}\operatorname{tr}(A) = \mu$ | Lah, Ribarič (1973); Denuit, Lefèvre, Shaked (*Math. Inequal. Appl.* 1(4), 585-613, 정리 5.1); Krnić, Mikić, Pečarić (*Adv. Oper. Theory* 1(1), 104-122, DOI: 10.22034/aot.1610.1040, 식 1.2) | 1973 / 1998 / 2016 | 3 (문헌별 각 1-2) | 확인됨 (Denuit 외, Krnić 외 본문 확인; Lah-Ribarič 1973 원문은 미확인) |
+| "$B_\mu$가 모든 $\mu \in (m, M)$에서 trace 무관 상계 $\log S(M/m)$보다 엄격히 작다"는 주장: $\mu^* = \frac{M-m}{\log(M/m)}$에서 $B_\mu = \log S(M/m)$으로 정확히 등호 성립 ($\mu \ne \mu^*$에서만 엄격히 작음). | 반증됨 | $\lambda_i \in [m, M]$, $0 < m < M$ | Simić (2009); Furuichi, Yanagi, Moradi (2023, 식 1.2) | 2009 / 2023 | 1 (조사자 3 지적, 조사자 1 문헌과 대조 확인) | 확인됨 |
+| 2차 모멘트(평균 $\mu$, 분산 $v$) + 하한 $m$ 최적 연속 상계: $\mu > m$, $b = \mu + \frac{v}{\mu-m}$, $p = \frac{v}{(\mu-m)^2 + v}$일 때 $G(A) \le B_v := \log\mu - p\log m - (1-p)\log b$. $0 < v < (\mu-m)(M-\mu)$이면 $B_v < B_\mu$이고, $v = (\mu-m)(M-\mu)$이면 $B_v = B_\mu$. 등호는 고유값이 $m$에 $np$개, $b$에 $n(1-p)$개 배치될 때($np \in \mathbb{Z}$, 예: Pei 행렬) 성립. | 증명됨 | $\lambda_i \ge m > 0$ (또는 $[m, M]$), 평균 $\mu$, 분산 $v \ge 0$ | Bai, Golub (*Ann. Numer. Math.* 4, 29-38, 정리 2); Denuit, Lefèvre, Shaked (1998, 정리 5.2); Timpanaro (arXiv:2102.12352, 정리 4.1); van Eekelen 외 (arXiv:2310.09995, 보조정리 2); Sao (arXiv:2601.12612, §7.4-7.5, $L_2(r)$) | 1997 / 1998 / 2021 / 2023 / 2026 | 3 (Bai-Golub 2, 나머지 각 1) | 확인됨 (Bai-Golub, Denuit 외, van Eekelen 외, Sao 본문 및 대수적 동치성 검증 완료; Timpanaro 부분 확인; Pittenger 1990 *Stat. Probab. Lett.* 10(2), 91-94, DOI: 10.1016/0167-7152(90)90001-N 및 Karlin-Studden 1966은 일반 이론만 확인, 로그 특수화 미확인) |
+| 분산 선형 상하계: $h(x; \mu) = \frac{\mu\log(\mu/x) + (x-\mu)}{\mu(x-\mu)^2}$에 대해 $h(M; \mu)v \le G(A) \le h(m; \mu)v$. $B_v$보다 느슨하나 단순 곡률 상계 $\frac{v}{2m^2}$과 달리 $m \to 0^+$에서 $O(\log(1/m))$로만 증가. | 증명됨 | $\lambda_i \in [m, M]$, 평균 $\mu$, 분산 $v$ | Liao, Berg (*The American Statistician* 73(3), 278-281, DOI: 10.1080/00031305.2017.1419145, arXiv:1707.08644, 예제 2); Gao, Sitharam, Roitberg (*Aust. J. Math. Anal. Appl.* 16(2), arXiv:1712.05267) | 2019 (arXiv 2017) | 2 | 확인됨 (Liao-Berg 본문 확인, Gao 외 부분 확인) |
+| 유한 차원 $n$의 양수 조건($\lambda_i > 0$, 구간 $[m, M]$ 없음) 최적 상계: $0 \le \frac{\sqrt{v}}{\mu} < \frac{1}{\sqrt{n-1}}$이면 $G(A) \le \log\mu - \frac{1}{n}\log(\mu - \sqrt{(n-1)v}) - \frac{n-1}{n}\log(\mu + \sqrt{v/(n-1)})$가 유한 $n$에서 정확히 최적. $\mu - \sqrt{(n-1)v} \ge m$이면 본 문제의 구간 제약 하에서도 그대로 최적임. $\frac{\sqrt{v}}{\mu} \ge \frac{1}{\sqrt{n-1}}$이면 양수 조건만으로는 기하평균 하한이 0. | 증명됨 | $\lambda_i > 0$, $n \ge 2$, 평균 $\mu$, 분산 $v$ | Burt Rodin (*Rocky Mountain J. Math.* 47(2), 637-648, arXiv:1409.0162, 정리 1) | 2017 (arXiv 2014) | 1 | 확인됨 (조사자 3 원문 확인 및 정리자 재확인) |
+| 고정 $[m, M]$에서의 차원 무관 비율 유계성과 특이 극한 붕괴: 고정 $[m, M]$과 $v > 0$에 대해 $\frac{v}{2M^2} \le G(A) \le B_v \le \frac{v}{2m^2}$이므로 $B_v / G(A) \le (M/m)^2$로 차원 $n$과 무관하게 유계. 반대로 고정된 비상수 스펙트럼에 느슨한 하한 $m \downarrow 0^+$를 주면 $B_v / G(A) \to \infty$로 발산(특이 극한 비율 유계성 반증). | 증명됨 / 일부 반증됨 | $\lambda_i \in [m, M]$, $v > 0$ | 조사자 3 해석적 도출 (Taylor 나머지 및 $B_v$ 극한) | 2026 | 1 | 확인됨 (초등 대수 및 Taylor 나머지 직접 검증) |
+| 고차 모멘트 및 차이형 AM-GM 보조 경계: $AM - GM$의 분산 및 유한 $n$ 상하계(Cartwright-Field, Tung), 역모멘트 및 고차 모멘트 급수 상하계(Mazur 외), 왜도와 첨도 결합 Grüss 형 정교화(Mishra), trace 기반 고유값 경계(Wolkowicz-Styan), $n$변수 평균비 축약(Aliyev). | 증명됨 | 문헌별 상이 (유계 지지, 유계 Hessian, 고차 모멘트 존재 등) | Tung (*Math. Comp.* 29(131), 834-836); Cartwright, Field (*Proc. AMS* 71(1), 36-38); Wolkowicz, Styan (*Linear Algebra Appl.* 29, 471-506); Ipsen, Lee (arXiv:1105.0437); Aliyev (*Mediterr. J. Math.* 22, 163, arXiv:2405.11947); Mazur 외 (CIKM 2025, arXiv:2502.03988); Mishra (arXiv:2601.05030) | 1975-2026 | 1-2 (Mazur 외 2, 나머지 각 1) | 부분 확인 (arXiv 초록 및 검색 요약 확인; Tung, Cartwright-Field, Wolkowicz-Styan 원문은 미확인) |
+| 구간 $[m, M]$ 제약 + 유한 차원 $n$ 균등 가중치($1/n$)에서의 정확한 최댓값과 양자화 격차: $np \notin \mathbb{Z}$이면서 $\mu - \sqrt{(n-1)v} < m$일 때, 구간 $[m, M]$ 내 $n$개 고유값의 정확한 최댓값(극값 스펙트럼 구조), 등호 조건, 그리고 $n \to \infty$에 따른 $B_v$ 대비 차원 의존 수렴 속도. | 열린 문제 | $\lambda_i \in [m, M]$, 균등 가중치 $1/n$, 고정 $(\mu, v)$, $np \notin \mathbb{Z}$, $\mu - \sqrt{(n-1)v} < m$ | Sao (2026)는 연속 완화 $\mathcal{F}_k \supset \mathcal{F}_{n,k}$ 관계만 명시; 구간 제약 하 폐형식 유한 $n$ 해는 조사 범위에서 미발견 | - | 3 (세 조사자 공통으로 유한 $n$ 정수 제약 영역을 미해결 후보로 지목) | 확인됨 (조사 범위 내 미발견) |
+| 스펙트럼 대칭성 제약($\lambda_i + \lambda_{n+1-i} = 2\mu$) 하의 SPD 로그행렬식 Jensen gap 정교화: $Y = (X-\mu)^2 \in [0, R^2]$ ($R = \min(\mu-m, M-\mu)$) 변환을 통한 대칭 3점 극값 상계와 유한 $n$ 이산 제약 하의 등호 조건 및 $B_v$ 대비 개선 폭 특성화. | 열린 문제 | $\lambda_i \in [m, M]$, $\lambda_i + \lambda_{n+1-i} = 2\mu$, 분산 $v$ | 일반 대칭 분포 모멘트 이론의 특수화로만 언급되며, SPD 유한 $n$ 대칭 스펙트럼 전용 비점근 정리는 조사 범위에서 미발견 | - | 0 (정리자 추가 검색으로 보완) | 확인됨 (조사 범위 내 미발견) |
+
+## 계획서의 정리는 이미 알려져 있는가
+
+**이미 증명됨**
+
+계획서의 1차 모멘트(trace) 상계 $B_\mu$는 Lah-Ribarič(1973) 및 Denuit, Lefèvre, Shaked(1998, 정리 5.1)에서, 2차 모멘트(평균과 분산)를 포함한 상계 $B_v$는 Bai와 Golub(1997, 정리 2), Denuit, Lefèvre, Shaked(1998, 정리 5.2), van Eekelen 외(2023, 보조정리 2), Sao(2026, §7.4-7.5)에서 등호 조건과 함께 이미 증명되었다. 추가로 유한 차원 $n$의 양수 조건에서도 $\sqrt{v}/\mu < 1/\sqrt{n-1}$ 영역은 Rodin(2017, 정리 1)이 이미 최적해를 증명했으므로, 실질적 신규성을 확보하려면 구간 $[m, M]$ 제약과 균등 가중치 $1/n$ 정수 중복도 조건이 동시에 작동하는 영역($np \notin \mathbb{Z}$이면서 $\mu - \sqrt{(n-1)v} < m$)의 비점근 정교화나 스펙트럼 대칭성 제약 하의 상계로 방향을 구체화해야 한다.
+
+## Known Approaches
+
+다음 단계에서 기존 기법을 새 아이디어로 중복 제안하지 않도록 이미 확립된 증명 기법을 정리한다.
+
+1. **선형 할선 보간과 극점 환원 (Edmundson-Lah-Ribarič, Simić)**: 볼록 함수 $-\log x$를 구간 $[m, M]$의 양 끝점을 잇는 선분으로 상계하여 1차 모멘트 최적 상계 $B_\mu$를 얻고, $\mu$에 대해 최대화해 $\log S(M/m)$을 도출하는 기법.
+2. **Gauss-Radau 구적법과 2차 Hermite 보간 다항식 (Bai-Golub, Golub-Meurant, Sao)**: $\log x$의 3계 도함수 부호($(\log x)''' = 2/x^3 > 0$)를 이용해 하한 $m$에서 함숫값을 맞추고 내부점 $b = \mu + v/(\mu-m)$에서 접하는 2차 Hermite 다항식으로 $\log x$를 아래에서 눌러 $B_v$와 등호 조건을 직접 얻는 기법.
+3. **모멘트 공간 쌍대성과 Tchebycheff 정준 표현 (Karlin-Studden, Denuit-Lefèvre-Shaked, Timpanaro, van Eekelen 외)**: $s$-볼록 순서($s=2, 3$) 또는 반무한 선형계획법의 강한 쌍대성과 Carathéodory 정리를 통해 극값 확률측도가 소수 지지점(2점 분포)에 집중됨을 증명하는 기법.
+4. **Taylor 전개 적분 나머지와 보조 기울기 함수 단조성 (Liao-Berg, Gao 외, Mishra)**: 2차 Taylor 나머지 기울기 $h(x; \mu) = \frac{\phi(x)-\phi(\mu)}{(x-\mu)^2} - \frac{\phi'(\mu)}{x-\mu}$가 $\phi'$의 오목성으로 인해 단조 감소함을 이용해 분산 선형 상계를 얻거나, Grüss 형 부등식으로 왜도와 첨도를 결합하는 기법.
+5. **대칭화 및 단일 변수 극값 축약 (Rodin, Aliyev)**: $n$변수 대칭 최적화 문제에서 고정된 평균과 분산(또는 평균비) 하에 서로 다른 값이 최대 두 종류($(n-1)$개 동일 값과 1개 극단 값)로 축약됨을 보여 1변수 미적분 문제로 환원하는 기법.
+
+## 조사 기록
+
+- **조사 일자**: 2026-12-01
+- **조사자별 검색어 요약**:
+  - 조사자 1 (claude/opus): Bai-Golub 행렬식 경계, Lah-Ribarič 역 Jensen 부등식 및 Specht 비율, Liao-Berg 및 Gao 외 분산 기반 Jensen gap, 2차 모멘트 2점 극값 분포(Chebyshev-Markov-Krein), Wolkowicz-Styan 고유값 경계, 유한 $n$ 이산 AM-GM 극값 등을 폭넓게 검색해 주요 PDF와 HTML 원문을 직접 확인함.
+  - 조사자 2 (agy/neon): Jensen gap 분산 상계(2020-2026 arXiv 포함), Bai-Golub Gauss-Radau 구적법, Specht, Cartwright-Field, Lah-Ribarič 고전 문헌, Karlin-Studden 정준 표현, Ipsen-Lee 행렬식 근사, 대칭 분포 및 이산 $n$ 경계 등을 검색함. 환경 제약으로 원문 직접 열람은 불가하여 전 항목 미확인 상태로 보고함.
+  - 조사자 3 (codex/sol): 고정 평균 및 분산 2점 분포 모멘트 문제, Denuit-Lefèvre-Shaked $s$-볼록 순서, Pittenger(1990), Rodin 유한 $n$ 분산 AM-GM 최적 상계, 균등 가중치(equal-weight) 모멘트 문제 및 상자 제약 곱 최소화, Sao(2026) trace power 로그행렬식 경계 등을 집중 검색하고 핵심 원문 4편을 직접 확인함.
+  - 정리자 추가 검색: 단일 조사자만 보고한 핵심 문헌(Sao 2026 §7.4-7.5, Rodin 2017 정리 1, Denuit 외 1998, Pittenger 1990, Tung 1975, Furuichi 외 2023, Mishra 2026, Ipsen-Lee 2011, Wolkowicz-Styan 1980, Aliyev 2025)을 교차 검증하고, 조사자 3인이 다루지 않은 스펙트럼 대칭성 제약($Y = (X-\mu)^2$ 변환)과 상자 제약 균등 가중치 모멘트 문제의 문헌 존재 여부를 추가 확인함.
+- **조사자 간 불일치 사항과 정리 방식**:
+  1. **2차 모멘트 최적 상계 $B_v$의 문헌 분산**: 조사자 1은 Bai-Golub(1997)과 van Eekelen 외(2023)를, 조사자 3은 Denuit-Lefèvre-Shaked(1998)와 Sao(2026)를 중심으로 보고함. 네 문헌의 공식을 정규화 변수 $(\mu, v, m)$로 환산해 대수적으로 비교한 결과 모두 동일한 상계 $B_v$임을 확인하고 하나의 통합 항목으로 합침.
+  2. **Bai-Golub 출판 연도**: 조사자 1은 1996/97, 조사자 2는 1997(일부 1996 인용)로 표기함. *Annals of Numerical Mathematics* Vol. 4의 공식 출판 연도가 1997년임을 확인해 1997년으로 통일함.
+  3. **1차 모멘트 상계 $B_\mu$의 trace 무관 기준선 대비 엄격 개선 여부**: 조사자 1은 $\mu$를 쓰면 trace 무관 상계보다 엄격히 작아짐이 자동 성립한다고 적었으나, 조사자 3이 $\mu^* = (M-m)/\log(M/m)$에서 $B_\mu = \log S(M/m)$으로 등호가 성립함을 지적함. 수학적으로 조사자 3의 지적이 맞으므로 "모든 $\mu$에서 엄격히 작다"는 명제를 반증됨으로 명시하고 $\mu \ne \mu^*$ 조건을 덧붙임.
+  4. **유한 차원 $n$ 최적 상계의 존재 범위**: 조사자 1과 2는 유한 $n$ 정확 해를 찾지 못했으나, 조사자 3이 양수 조건에서 Rodin(2017) 정리 1을 발굴함. 정리자가 Rodin(2017)의 정확한 구간 조건($\sqrt{v}/\mu < 1/\sqrt{n-1}$)과 극값 스펙트럼을 재확인하여, 실제 열린 영역을 "$np \notin \mathbb{Z}$이면서 $\mu - \sqrt{(n-1)v} < m$인 상자 제약 유한 $n$ 영역"으로 명확히 한정함.
+  5. **제어기 DOI 조회 오류 4건 교정**: Pittenger(1990), Krnić 외(2016), Furuichi 외(2023)의 DOI는 보고서 내 마크다운 링크 괄호나 한국어 조사(`의`)가 붙어 파싱되면서 조회에 실패했고, Liao-Berg(2019)는 429 제한 때문이었음. 네 문헌 모두 정확한 서지와 DOI/arXiv 번호를 재확인해 표에 반영함.
+  6. **누락된 하위 주제(스펙트럼 대칭성) 보완**: 계획서 2절의 스펙트럼 대칭성 제약은 세 조사자 보고에서 구체적 정리가 빠져 있었으므로 정리자가 추가 검색을 수행해 열린 문제 후보로 보완함.

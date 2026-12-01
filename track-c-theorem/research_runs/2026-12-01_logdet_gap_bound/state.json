@@ -1,0 +1,145 @@
+{
+  "run_id": "2026-12-01_logdet_gap_bound",
+  "status": "PUSHING",
+  "phase": "final",
+  "done": [
+    "workspace",
+    "recon",
+    "known_C",
+    "ideation",
+    "track_C",
+    "audit"
+  ],
+  "calls": {
+    "sonnet": 1,
+    "claude": 7,
+    "opus": 6,
+    "neon": 7,
+    "agy": 7,
+    "sol": 4,
+    "codex": 4
+  },
+  "exhausted": [],
+  "slots": {},
+  "locks": {},
+  "base_commit": "9e631b1e7abc366d84a56b252f3de0b5815ed512",
+  "best_commit": "9e631b1e7abc366d84a56b252f3de0b5815ed512",
+  "phase_sec": {
+    "workspace": 4.691740036010742,
+    "recon": 655.0757038593292,
+    "known_C": 0.1380479335784912,
+    "ideation": 821.6333782672882,
+    "track_C": 1381.1705634593964,
+    "audit": 628.9592885971069
+  },
+  "wait_sec": 48112.912417173386,
+  "ideation": {
+    "round": 1,
+    "threads": [
+      {
+        "n": 1,
+        "critic": 0,
+        "open": false,
+        "verdicts": {
+          "D1_A": {
+            "id": "D1_A",
+            "verdict": "reject",
+            "reason": "유한 차원 정확 상계가 기존 문헌에 있으며, 거의 상수인 스펙트럼에서 상계 대 실제값 비율이 발산한다.",
+            "round": 1
+          },
+          "D1_B": {
+            "id": "D1_B",
+            "verdict": "accept",
+            "reason": "경계 부호와 이차 조건으로 유한 차원 극값 구조를 뒷받침한다. Rodin 극한은 조건부이며 수렴률은 별도 검증이 필요하다.",
+            "round": 1
+          },
+          "D1_C": {
+            "id": "D1_C",
+            "verdict": "reject",
+            "reason": "정확 상계는 기존 곱 최소화 정리의 직접 적용이고, 홀수 차원의 하한 등호 조건이 틀린다.",
+            "round": 1
+          }
+        },
+        "dsess": {
+          "history": "<repo>/research_runs/2026-12-01_logdet_gap_bound/02_ideation/t01_diverger.history.md",
+          "provider": "claude",
+          "model": "opus",
+          "id": "14549902-d09c-4ff5-83b9-10e2fde5930b"
+        },
+        "csess": {
+          "history": "<repo>/research_runs/2026-12-01_logdet_gap_bound/02_ideation/t01_critic.history.md",
+          "provider": "codex",
+          "model": "sol",
+          "id": "01a23108-cf3c-7f01-8406-e0f6e1771da5"
+        }
+      },
+      {
+        "n": 2,
+        "critic": 1,
+        "open": false,
+        "verdicts": {
+          "D2_A": {
+            "id": "D2_A",
+            "verdict": "accept",
+            "reason": "극값 구조(3차 다항식 근 이동), 폐형식, 자동 실현 가능성, O(1/n) 급수를 손으로 검산해 모두 맞았다. 문헌 조사가 지목한 열린 영역을 정확히 겨냥한다. 구간 제약 유한 n 형태의 선행 결과 여부와 하계의 m 경계 쪽은 증명·반증 단계에서 확인이 필요하다.",
+            "round": 1
+          },
+          "D2_B": {
+            "id": "D2_B",
+            "verdict": "accept",
+            "reason": "직교 분해, 대칭 상계·하계, 비율 상한, ε-준대칭 확장이 모두 참이고 계획서 2절의 대칭 제약 범위 안이다. 다만 증명이 초등적이고 '지수적 개선', '정확히 1/2'은 과장이며 엄밀 부등식에는 B_v의 엄밀 오목성 근거가 필요하다. 우선순위는 D2_A 아래.",
+            "round": 1
+          },
+          "D2_C": {
+            "id": "D2_C",
+            "verdict": "accept",
+            "reason": "Hermite 오차 함수의 부호·단조성과 나머지 모멘트 공식을 검산해 경계가 '최대 r개 이상치' 가정 아래 유효하다. m→0 붕괴를 실제로 해소한다. λ_{r+1} 하한이라는 추가 가정과, 유한 n 등호가 정수 조건에 묶이는 점은 진술에 명시해야 한다.",
+            "round": 1
+          },
+          "D2_D": {
+            "id": "D2_D",
+            "verdict": "reject",
+            "reason": "정확한 Hadamard 항등식에 기존 B_v를 상관행렬에 적용한 것뿐이라 정리 내용이 얇다. 포락선 때문에 개선은 정의상 자명하다. 기저 의존 경계라 계획서의 스펙트럼 틀과 평가 계약 밖이다.",
+            "round": 1
+          }
+        },
+        "dsess": {
+          "history": "<repo>/research_runs/2026-12-01_logdet_gap_bound/02_ideation/t02_diverger.history.md",
+          "provider": "agy",
+          "model": "neon",
+          "id": "1fe088a8-8c11-49ed-852b-48d52d704feb"
+        },
+        "csess": {
+          "history": "<repo>/research_runs/2026-12-01_logdet_gap_bound/02_ideation/t02_critic.history.md",
+          "provider": "claude",
+          "model": "opus",
+          "id": "bff06529-d9b5-4936-9733-79cc6b2e39e2"
+        }
+      }
+    ]
+  },
+  "track_C": {
+    "round": 2,
+    "verdict": {
+      "tested_cases": 266,
+      "counterexamples_found": 0,
+      "worst_counterexample": null,
+      "tightness_ok": false,
+      "no_equality_reason": null,
+      "by_category": {
+        "extreme": 42,
+        "singular": 119,
+        "equality": 42,
+        "typical": 63
+      },
+      "coverage_missing": [],
+      "logic_sound": true,
+      "scope_realistic": true,
+      "non_trivial": true,
+      "fatal_flaws": []
+    }
+  },
+  "fallbacks": [
+    "codex/sol → agy/neon"
+  ]
+}

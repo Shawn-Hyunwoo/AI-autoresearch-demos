@@ -1,0 +1,21 @@
+{
+  "tested_cases": 833,
+  "counterexamples_found": 0,
+  "worst_counterexample": null,
+  "tightness_ok": false,
+  "no_equality_reason": null,
+  "by_category": {
+    "extreme": 112,
+    "singular": 308,
+    "equality": 322,
+    "typical": 91
+  },
+  "coverage_missing": [],
+  "logic_sound": false,
+  "scope_realistic": true,
+  "non_trivial": true,
+  "fatal_flaws": [
+    "분산 임계점에서 하한을 영으로 보내면 정확 상계가 로그 속도로 발산한다.",
+    "같은 평균과 분산에서 배증한 차원의 상계는 감소하지 않으며, 실제값 대비 비율이 매번 엄격히 증가하는 입력이 있다."
+  ]
+}
