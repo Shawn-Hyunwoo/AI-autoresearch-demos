@@ -1,0 +1,182 @@
+{
+  "status": "ok",
+  "wall_time_sec": 3.436293332837522,
+  "cases": {
+    "BASE_3@n4_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.54,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.025352459400892258,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 54
+      }
+    },
+    "BASE_7@n6": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.6,
+      "direction": "higher_is_better",
+      "wall_time_sec": 3.0502780340611935,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 60,
+        "n_qubits": 6,
+        "depth": 14,
+        "two_qubit_gates": 12,
+        "shots": 1024
+      }
+    },
+    "BASE_7@n6_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.51,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.7901926850900054,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 51,
+        "n_qubits": 6,
+        "depth": 14,
+        "two_qubit_gates": 12,
+        "shots": 1024
+      }
+    },
+    "BASE_8@n4_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.55,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.13324667047709227,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 55,
+        "n_qubits": 4,
+        "depth": 7,
+        "two_qubit_gates": 4,
+        "shots": 1024
+      }
+    },
+    "BASE_8@n6_ntr120": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.74,
+      "direction": "higher_is_better",
+      "wall_time_sec": 1.7338303541764617,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 74,
+        "n_qubits": 6,
+        "depth": 9,
+        "two_qubit_gates": 6,
+        "shots": 1024
+      }
+    },
+    "BASE_8@n6_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.66,
+      "direction": "higher_is_better",
+      "wall_time_sec": 1.6908402843400836,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 66,
+        "n_qubits": 6,
+        "depth": 9,
+        "two_qubit_gates": 6,
+        "shots": 1024
+      }
+    },
+    "D1_A@n4_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.74,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.04763752222061157,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 74,
+        "n_qubits": 4,
+        "depth": 3,
+        "two_qubit_gates": 2,
+        "shots": 1024
+      }
+    },
+    "D1_A@n6_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.56,
+      "direction": "higher_is_better",
+      "wall_time_sec": 2.6382771879434586,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 56,
+        "n_qubits": 6,
+        "depth": 3,
+        "two_qubit_gates": 3,
+        "shots": 1024
+      }
+    },
+    "D1_A_twin@n6_ntr120": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.66,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.017079496756196022,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 66
+      }
+    },
+    "D1_A_twin@n6_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.62,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.01647339202463627,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 62
+      }
+    },
+    "D2_A@n4_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.78,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.5374002661556005,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 78
+      }
+    },
+    "D2_C@n4_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.84,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.020921858958899975,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 84,
+        "n_qubits": 4,
+        "depth": 4,
+        "two_qubit_gates": 2,
+        "shots": 1024
+      }
+    },
+    "D2_C_twin@n4_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.88,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.0225609689950943,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 88
+      }
+    }
+  },
+  "repaired": false
+}

@@ -1,0 +1,15 @@
+SUMMARY: Advance D1_A. Its pilot can test whether Bell readout improves held-out accuracy at the same total shot budget. D1_B leaves that budget comparison unresolved, and D1_C cannot measure its proposed feature set with the stated readout. There are no prior discarded candidates to compare against.
+
+DISCOVERY:
+
+- **D1_A — accept.** Bell readout jointly estimates the commuting \(XX\) and \(ZZ\) observables. The included phase features contain the generator’s signal, which makes the approach plausible and gives it a strong task-specific inductive bias. The exact classical twin controls for that bias. The matched-shot local control can construct the same features by estimating pair means in the X and Z bases and multiplying across disjoint pairs. Its estimator variance may differ from Bell readout’s, so the pilot should measure the accuracy gap directly. Gate-local noise can attenuate \(XX\) and \(ZZ\) differently, which makes the noisy comparison consequential. This pilot tests measurement efficiency alongside the periodic RBF and Fourier baselines. [Dataset generator](<repo>/src/vqc_baseline.py:15)
+- **D1_B — reject.** Spending more shots near the decision boundary is plausible, and the fixed-shot version of the same classifier is the right control. Prior work already tests threshold-based adaptive quantum inference with matched-budget controls. The proposed repeated standard-error check is a stopping heuristic whose error rate is unspecified. Training calibration can miss the target average on held-out inputs, and repeated shot draws on the same split measure only within-split variation. The stated kill rule can therefore reward extra shots or overstate confidence in a small accuracy gain. [Adaptive-shot inference preprint](/https://arxiv.org/html/2610.05835v1#S3.SS6)
+- **D1_C — reject.** The product-RY mean-field identity gives an exact classical periodic RBF reference. The proposed uniform Pauli settings and Bell readout omit mixed-axis correlators such as \(X\otimes Y\), leaving the pairwise kernel underspecified. Connected correlations can also occur in separable mixed states. The kill rule can compare predictive accuracy, but its ablations cannot attribute a gain to entanglement.
+
+NEXT: For D1_A, use the same held-out examples and total shots for both readouts, include measurement gates in the noise model, and apply the proposed accuracy cutoff to the paired results. This was a desk review. No files changed, and runtime and accuracy remain unverified.
+
+VERDICT:
+
+```json
+{"verdicts":[{"id":"D1_A","verdict":"accept","reason":"The matched-shot local readout and exact classical twin make the measurement-efficiency claim directly testable."},{"id":"D1_B","verdict":"reject","reason":"The pilot leaves realized held-out shot matching and split-level uncertainty unresolved, so its kill rule cannot reliably establish an accuracy gain at equal cost."},{"id":"D1_C","verdict":"reject","reason":"The specified readout omits mixed-axis features, and the connected-correlation ablation cannot isolate entanglement."}]}
+```

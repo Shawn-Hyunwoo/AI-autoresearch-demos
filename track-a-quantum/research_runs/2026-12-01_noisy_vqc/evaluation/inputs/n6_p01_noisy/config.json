@@ -1,0 +1,10 @@
+{
+ "regime": "n6_p01_noisy",
+ "n_qubits": 6,
+ "n_train": 200,
+ "n_test": 100,
+ "shots": 1024,
+ "depol_p": 0.01,
+ "noise_model": "depolarizing rho->(1-p)rho+p*I/2^k(x)Tr_k(rho) after every 1q (k=1) and 2q (k=2) gate, including basis-change gates; shots = total shots per input (split across settings if several)",
+ "train_label_flip": 0.05
+}

@@ -1,0 +1,5 @@
+[prepare.py rc=0]
+wrote 12 regimes: main, n4_exact, n4_s256, n4_p005_noisy, n4_p01_noisy, n4_s256_p01_noisy, n4_ntr60, n4_ntr120, n6, n6_p01_noisy, n6_ntr60, n6_ntr120
+
+[test_gate.py rc=0]
+test_gate OK: (a) pass, (b) 13 broken results rejected, (c) BASE_1=1.0, train agreement 0.945, BASE_5 guard ok

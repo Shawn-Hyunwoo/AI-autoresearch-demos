@@ -1,0 +1,13 @@
+{
+  "guard_pass": true,
+  "guard_reason": "ok",
+  "primary_metric": 0.86,
+  "direction": "higher_is_better",
+  "wall_time_sec": 0.4042992442846298,
+  "secondary_metrics": {
+    "n_eval": 100,
+    "n_correct": 86
+  },
+  "status": "ok",
+  "repaired": false
+}

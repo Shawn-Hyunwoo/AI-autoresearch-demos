@@ -1,0 +1,8 @@
+{
+ "n_qubits": 4,
+ "depth": 6,
+ "two_qubit_gates": 4,
+ "shots": 1024,
+ "n_settings": 1,
+ "depol_p": 0.01
+}

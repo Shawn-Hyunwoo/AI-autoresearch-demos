@@ -1,0 +1,962 @@
+{
+  "run_id": "2026-12-01_noisy_vqc",
+  "status": "PUSHING",
+  "phase": "final",
+  "done": [
+    "workspace",
+    "recon",
+    "ideation",
+    "pilot",
+    "gate_pilot",
+    "track_A",
+    "final_test_A",
+    "audit"
+  ],
+  "calls": {
+    "sonnet": 1,
+    "claude": 10,
+    "neon": 7,
+    "agy": 7,
+    "opus": 9,
+    "sol": 3,
+    "codex": 3
+  },
+  "exhausted": [],
+  "slots": {},
+  "locks": {
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/metrics.py": "b4e233c93f3affb53b710180596dcf25363b8f2c450096c49b990c276ec8e8ba",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/test_gate.py": "81f177b90908921437cf97021707231331dea0da589f9ed949b7098b53156e08",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/prepare.py": "b6deb276f8936a38a121c1d7004778c68e48d1a62ae95b516e8d82369160508d",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_ntr120/config.json": "8f01dd1a586dc0a674e369a0cb80307213a43b3411ea8bf7a336ba21b31f0e58",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_ntr120/data.npz": "f9190a78203050d18b5bce322a0d2ec4aa189c34527aff3a79335c6a7f5a7d6e",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_ntr60/config.json": "01436e5570d567d4b0b51756b4eb47a49f338fd8b44f287e33830f1dbef0ab18",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_ntr60/data.npz": "8e309d90657e171d64b67356a436c6de270466baf10135da8d28b9ccc7a87654",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n6_ntr120/config.json": "0c226522edbea3bbf3f3741464c20b1bfa53918295caf1b3e6e8a076874bac5c",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n6_ntr120/data.npz": "77fb6d9c4e0f1f88d3b0203b992485aa04376a2bbe0c7d41ba406953cf036d7d",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n6_ntr60/config.json": "e158e30d6da48b8dc6a50741672dc17f03f2bdb33650ae7e309635fd5a594e82",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n6_ntr60/data.npz": "2fb7553e4ba07e91d1be0522818c167b139a24c12e525c7c4a03deaa62d2324f",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_p005_noisy/config.json": "2bc3066ed4604b71b33d940dc4f332d7e64a223f616ef30e643ccf840e1c3423",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_p005_noisy/data.npz": "61a2049bb48789dba0d74801daac9c26112b4210e1475af426ae0e111f061079",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/main/config.json": "b33818099048fa419685d5bb9487089adfc704ffb427c86133085ea386fc95c7",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/main/data.npz": "61a2049bb48789dba0d74801daac9c26112b4210e1475af426ae0e111f061079",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n6/config.json": "ba36b1bf286cc6a8e471dc757dc3db9eea6534c219ea79ae0a26440de9805ace",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n6/data.npz": "e61a064467e5cef2a6659c2508b9b2e76ba347517937af7ce22a56ea6ea49b54",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_exact/config.json": "128ec96b0158fed35087648b0958e99b12d31a38214c5d16bdfedf4c4868425f",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_exact/data.npz": "61a2049bb48789dba0d74801daac9c26112b4210e1475af426ae0e111f061079",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_p01_noisy/config.json": "aec4561a405d2d89f9d68e68784c89df943c214a297073afb3a7efdadd48c44a",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_p01_noisy/data.npz": "61a2049bb48789dba0d74801daac9c26112b4210e1475af426ae0e111f061079",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n6_p01_noisy/config.json": "361d071d767b54970c6311b737a710d7f6af3369fdf12290a6dfaeda3d74f180",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n6_p01_noisy/data.npz": "e61a064467e5cef2a6659c2508b9b2e76ba347517937af7ce22a56ea6ea49b54",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_s256/config.json": "11433d38013344d242fb55495ff2eb7a164235398d71601c8578faf7275cf4c7",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_s256/data.npz": "61a2049bb48789dba0d74801daac9c26112b4210e1475af426ae0e111f061079",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_s256_p01_noisy/config.json": "6c8419b190909fb0a3f27915092c3b6a27afbae080a2805fbe7261bea2448a1b",
+    "repo/research_runs/2026-12-01_noisy_vqc/evaluation/inputs/n4_s256_p01_noisy/data.npz": "61a2049bb48789dba0d74801daac9c26112b4210e1475af426ae0e111f061079",
+    "hidden/n4_ntr120/labels.json": "54b513936f023ae3aca4fe85ea17df9c9552c58512837d47571d44c229fef928",
+    "hidden/n4_ntr60/labels.json": "3199bea85b3df8ec69d4dcb53467137e9844734bcf896f5241e5590bb664acdd",
+    "hidden/n6_ntr120/labels.json": "dca665276b70869bb5033632854ad0c99177f54e52da12e33c3bca7e5d556aca",
+    "hidden/n6_ntr60/labels.json": "c73e4cdb101f08d2c0af9eb8349e0ab0c5d672d0083cc43807c260a979136398",
+    "hidden/n4_p005_noisy/labels.json": "76eae2b70042899ff69deb597a25409ef62f4d5be81922482aa9cf722ae6a541",
+    "hidden/main/labels.json": "246c375388dcd8126a873e583728fe8797cf2ca9e30a8301ccb2675eb234db83",
+    "hidden/n6/labels.json": "26d705bc518db8183ebf68e8c77d7f97794ceb86ac014df85879bedef2ed0005",
+    "hidden/n4_exact/labels.json": "8838bfc74a149951f9e185234d4e315593542babbad41417e690df6d661c91a7",
+    "hidden/n4_p01_noisy/labels.json": "feb947e1c46f95992afe0b7253c538d115e13ffd275de0594f87bf04710a6211",
+    "hidden/n6_p01_noisy/labels.json": "6369b8d60c51b837a6a3557ce90a855efff38e945f089d909d58818078e1b291",
+    "hidden/n4_s256/labels.json": "374f70870c9ddb489dd3ad0a100e58f14282209a0b50d0978ee3d85ffb6595ee",
+    "hidden/n4_s256_p01_noisy/labels.json": "1b612311dcd62fd2fbf94757f4fdc714d6d161fdc58f85ed44db30e08ce5a575",
+    "hidden/final/n4_ntr120/labels.json": "aa973b4e2fd9ab938999b58cbbe13dc2ae42be8b5dccebfadc372ab929fc368f",
+    "hidden/final/n4_ntr60/labels.json": "e0401e0984197b9f0ba3f32378863fc0f1e863553ee2394915233ebed5fde345",
+    "hidden/final/n6_ntr120/labels.json": "360e3e1d94cc3f2b8954415e5911da8610348d79646f181f7904130d6e3aab00",
+    "hidden/final/n6_ntr60/labels.json": "a99fbea972bcb1b67f3f7eb5b94d30f18f9efa1d2210353a6ba0d03e21a92e5b",
+    "hidden/final/n4_p005_noisy/labels.json": "bf23c5142d04c34ed5629d062c0d051252e57836f46430fcd6807ec2b694bba9",
+    "hidden/final/main/labels.json": "a4579810a93cc1326e3cfd2135bedf2a615b41037be9fe42a4789f8c41a6358a",
+    "hidden/final/n6/labels.json": "c030d3c4d53b69e38aec98da02bc3bf59d20dafed74994ae98db96a9359f6618",
+    "hidden/final/n4_exact/labels.json": "9002e87c7b85e6e9fdeb3104da98ba9f8b073a6e0d8b43caccb6e049144ca4ee",
+    "hidden/final/n4_p01_noisy/labels.json": "748629367fd047a75520fcd15a9ac91b43d4dbf15a8fe6e3975ac8cca96a8966",
+    "hidden/final/n6_p01_noisy/labels.json": "fa8803460711be89f2418e2a4fbfab72f8d0447ad2d5d50a21aa6ae754bebbf1",
+    "hidden/final/n4_s256/labels.json": "cc63a6a356cc852c34da08193edab87019e5c0282a6dc27d92257de76033893b",
+    "hidden/final/n4_s256_p01_noisy/labels.json": "ed759a934bb208de3fefebc80fffeaf8f66a88b1b493afd32a18084bbef4ee53",
+    "hidden/final/inputs/n4_ntr120/config.json": "8f01dd1a586dc0a674e369a0cb80307213a43b3411ea8bf7a336ba21b31f0e58",
+    "hidden/final/inputs/n4_ntr120/data.npz": "b3f711fd67f0d72ed1badde408930278e996515301715affc4830dacdfc82931",
+    "hidden/final/inputs/n4_ntr60/config.json": "01436e5570d567d4b0b51756b4eb47a49f338fd8b44f287e33830f1dbef0ab18",
+    "hidden/final/inputs/n4_ntr60/data.npz": "62cb21e03221add073c3db0a2d0dd2a753c79131bb47f3383a85ea46bee5d8cb",
+    "hidden/final/inputs/n6_ntr120/config.json": "0c226522edbea3bbf3f3741464c20b1bfa53918295caf1b3e6e8a076874bac5c",
+    "hidden/final/inputs/n6_ntr120/data.npz": "73a83ed67b8635c73dc2b9f85163521b1926417d00c092add83a30ef8be1c5e3",
+    "hidden/final/inputs/n6_ntr60/config.json": "e158e30d6da48b8dc6a50741672dc17f03f2bdb33650ae7e309635fd5a594e82",
+    "hidden/final/inputs/n6_ntr60/data.npz": "8724414c5eb4b6b61ec0f3d4cb749d4a592c0630557f9685fa99d929e0a1c831",
+    "hidden/final/inputs/n4_p005_noisy/config.json": "2bc3066ed4604b71b33d940dc4f332d7e64a223f616ef30e643ccf840e1c3423",
+    "hidden/final/inputs/n4_p005_noisy/data.npz": "49f64eb510ab35ed5df96c698d0dfa16554f66e0f3231c0d32c8e8dc3f1599fd",
+    "hidden/final/inputs/main/config.json": "b33818099048fa419685d5bb9487089adfc704ffb427c86133085ea386fc95c7",
+    "hidden/final/inputs/main/data.npz": "49f64eb510ab35ed5df96c698d0dfa16554f66e0f3231c0d32c8e8dc3f1599fd",
+    "hidden/final/inputs/n6/config.json": "ba36b1bf286cc6a8e471dc757dc3db9eea6534c219ea79ae0a26440de9805ace",
+    "hidden/final/inputs/n6/data.npz": "cfd24b88b5a78c284b5286a8483709b58a94343dc52caae59b5ee352a03aaa1e",
+    "hidden/final/inputs/n4_exact/config.json": "128ec96b0158fed35087648b0958e99b12d31a38214c5d16bdfedf4c4868425f",
+    "hidden/final/inputs/n4_exact/data.npz": "49f64eb510ab35ed5df96c698d0dfa16554f66e0f3231c0d32c8e8dc3f1599fd",
+    "hidden/final/inputs/n4_p01_noisy/config.json": "aec4561a405d2d89f9d68e68784c89df943c214a297073afb3a7efdadd48c44a",
+    "hidden/final/inputs/n4_p01_noisy/data.npz": "49f64eb510ab35ed5df96c698d0dfa16554f66e0f3231c0d32c8e8dc3f1599fd",
+    "hidden/final/inputs/n6_p01_noisy/config.json": "361d071d767b54970c6311b737a710d7f6af3369fdf12290a6dfaeda3d74f180",
+    "hidden/final/inputs/n6_p01_noisy/data.npz": "cfd24b88b5a78c284b5286a8483709b58a94343dc52caae59b5ee352a03aaa1e",
+    "hidden/final/inputs/n4_s256/config.json": "11433d38013344d242fb55495ff2eb7a164235398d71601c8578faf7275cf4c7",
+    "hidden/final/inputs/n4_s256/data.npz": "49f64eb510ab35ed5df96c698d0dfa16554f66e0f3231c0d32c8e8dc3f1599fd",
+    "hidden/final/inputs/n4_s256_p01_noisy/config.json": "6c8419b190909fb0a3f27915092c3b6a27afbae080a2805fbe7261bea2448a1b",
+    "hidden/final/inputs/n4_s256_p01_noisy/data.npz": "49f64eb510ab35ed5df96c698d0dfa16554f66e0f3231c0d32c8e8dc3f1599fd"
+  },
+  "base_commit": "54dc78b27928dafc1927f21b1beb52a1af2fc3b8",
+  "best_commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69",
+  "phase_sec": {
+    "workspace": 4.7570960521698,
+    "recon": 357.49457454681396,
+    "ideation": 321.1754777431488,
+    "pilot": 1431.5906119346619,
+    "gate_pilot": 48.76811122894287,
+    "track_A": 406.23398518562317,
+    "final_test_A": 119.57349967956543,
+    "audit": 1018.9070014953613
+  },
+  "ideation": {
+    "round": 1,
+    "threads": [
+      {
+        "n": 1,
+        "critic": 0,
+        "open": false,
+        "verdicts": {
+          "D1_A": {
+            "id": "D1_A",
+            "verdict": "accept",
+            "reason": "The matched-shot local readout and exact classical twin make the measurement-efficiency claim directly testable.",
+            "round": 1
+          },
+          "D1_B": {
+            "id": "D1_B",
+            "verdict": "reject",
+            "reason": "The pilot leaves realized held-out shot matching and split-level uncertainty unresolved, so its kill rule cannot reliably establish an accuracy gain at equal cost.",
+            "round": 1
+          },
+          "D1_C": {
+            "id": "D1_C",
+            "verdict": "reject",
+            "reason": "The specified readout omits mixed-axis features, and the connected-correlation ablation cannot isolate entanglement.",
+            "round": 1
+          }
+        },
+        "dsess": {
+          "history": "<repo>/research_runs/2026-12-01_noisy_vqc/02_ideation/t01_diverger.history.md",
+          "provider": "claude",
+          "model": "opus",
+          "id": "363e1d96-02b7-4b94-a341-f08e840975d4"
+        },
+        "csess": {
+          "history": "<repo>/research_runs/2026-12-01_noisy_vqc/02_ideation/t01_critic.history.md",
+          "provider": "codex",
+          "model": "sol",
+          "id": "01a2304b-a924-7c31-b8e6-bee31459df08"
+        }
+      },
+      {
+        "n": 2,
+        "critic": 1,
+        "open": false,
+        "verdicts": {
+          "D2_A": {
+            "id": "D2_A",
+            "verdict": "accept",
+            "reason": "Target is exactly 2-3 active cosine pairs in the Ω₁ lattice, so group-sparse logistic regression is the strongest fair classical ceiling on the same frequencies a 1-layer Pauli-encoded VQC can reach; cheap, tuned inside CV, and its kill_if is concrete and measurable.",
+            "round": 1
+          },
+          "D2_B": {
+            "id": "D2_B",
+            "verdict": "reject",
+            "reason": "Redundant second classical surrogate over the same Ω₁ basis as D2_A within a 4-iteration budget; its noise-prediction clause needs noisy quantum kernels no candidate here produces, Spearman over 2-4 noise levels means little, and the disjunctive kill_if is too easy to pass.",
+            "round": 1
+          },
+          "D2_C": {
+            "id": "D2_C",
+            "verdict": "accept",
+            "reason": "Cheap quantum candidate that covers gate-level noise, shots and resources.json, but its features are classically computable trig monomials and its 0-CNOT ablation confounds entanglement with the missing Y basis; the builder must check exact-simulation target R² for the chosen θ and add an unentangled control with an X/Y basis readout before any entanglement claim.",
+            "round": 1
+          }
+        },
+        "dsess": {
+          "history": "<repo>/research_runs/2026-12-01_noisy_vqc/02_ideation/t02_diverger.history.md",
+          "provider": "agy",
+          "model": "neon",
+          "id": "0fc9173a-1cf7-446f-9f60-016d9674fe82"
+        },
+        "csess": {
+          "history": "<repo>/research_runs/2026-12-01_noisy_vqc/02_ideation/t02_critic.history.md",
+          "provider": "claude",
+          "model": "opus",
+          "id": "f20697fc-3679-4f7d-acc9-b6bc534bf15d"
+        }
+      }
+    ]
+  },
+  "retries": [
+    "claude/opus builder"
+  ],
+  "wait_sec": 90.25753498077393,
+  "track_A": {
+    "iter": 4,
+    "stale": 0,
+    "best_metric": null,
+    "advice": "없음",
+    "cases": {
+      "BASE_1": {
+        "guard_pass": true,
+        "primary_metric": 1.0,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 2.8175922731558483e-05,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_2": {
+        "guard_pass": true,
+        "primary_metric": 0.5599999999999999,
+        "spread": 0.015275252316519444,
+        "n_seeds": 3,
+        "wall_time_sec": 0.076767949697872,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_3": {
+        "guard_pass": true,
+        "primary_metric": 0.5966666666666667,
+        "spread": 0.008819171036881977,
+        "n_seeds": 3,
+        "wall_time_sec": 0.07388267697145541,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_3@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.6266666666666667,
+        "spread": 0.016666666666666684,
+        "n_seeds": 3,
+        "wall_time_sec": 0.06677773812164862,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_3@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.63,
+        "spread": 0.020000000000000018,
+        "n_seeds": 3,
+        "wall_time_sec": 0.03458297252655029,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_3@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.48000000000000004,
+        "spread": 0.025166114784235836,
+        "n_seeds": 3,
+        "wall_time_sec": 0.021035550783077877,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_4": {
+        "guard_pass": true,
+        "primary_metric": 0.7033333333333333,
+        "spread": 0.013333333333333346,
+        "n_seeds": 3,
+        "wall_time_sec": 0.02449139238645633,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_4@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.6633333333333333,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 0.029718537194033463,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_4@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.5933333333333333,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 0.0162684873988231,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_4@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.61,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 0.013192399715383848,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_5": {
+        "guard_pass": true,
+        "primary_metric": 0.5966666666666667,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 1.1662356213976939,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_7": {
+        "guard_pass": true,
+        "primary_metric": 0.6166666666666667,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 0.2357990937307477,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_8": {
+        "guard_pass": true,
+        "primary_metric": 0.6933333333333334,
+        "spread": 0.02905932629027115,
+        "n_seeds": 3,
+        "wall_time_sec": 0.31116100773215294,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "BASE_8@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.7433333333333334,
+        "spread": 0.03756475889861549,
+        "n_seeds": 3,
+        "wall_time_sec": 2.510484466329217,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A": {
+        "guard_pass": true,
+        "primary_metric": 0.8433333333333333,
+        "spread": 0.012018504251546642,
+        "n_seeds": 3,
+        "wall_time_sec": 0.05966182425618172,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A@n4_s256": {
+        "guard_pass": true,
+        "primary_metric": 0.8,
+        "spread": 0.015275252316519444,
+        "n_seeds": 3,
+        "wall_time_sec": 0.062494697670141854,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.7133333333333333,
+        "spread": 0.006666666666666673,
+        "n_seeds": 3,
+        "wall_time_sec": 4.206634013913572,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_local": {
+        "guard_pass": true,
+        "primary_metric": 0.7933333333333333,
+        "spread": 0.014529663145135558,
+        "n_seeds": 3,
+        "wall_time_sec": 0.1971689397469163,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_local@n4_s256": {
+        "guard_pass": true,
+        "primary_metric": 0.7133333333333333,
+        "spread": 0.008819171036881977,
+        "n_seeds": 3,
+        "wall_time_sec": 0.20484705020984015,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_local@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.6466666666666667,
+        "spread": 0.008819171036881977,
+        "n_seeds": 3,
+        "wall_time_sec": 31.808845130416255,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_local_noisy@n4_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.7833333333333333,
+        "spread": 0.02848001248439176,
+        "n_seeds": 3,
+        "wall_time_sec": 0.31331121114393073,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_local_noisy@n4_s256_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.7566666666666667,
+        "spread": 0.008819171036881977,
+        "n_seeds": 3,
+        "wall_time_sec": 0.31388855290909606,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_noisy@n4_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.8233333333333334,
+        "spread": 0.021858128414339983,
+        "n_seeds": 3,
+        "wall_time_sec": 0.09110446088016033,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_noisy@n4_s256_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.8,
+        "spread": 0.009999999999999972,
+        "n_seeds": 3,
+        "wall_time_sec": 0.10417951891819636,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_noisy@n6_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.7233333333333333,
+        "spread": 0.012018504251546642,
+        "n_seeds": 3,
+        "wall_time_sec": 7.563567236997187,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_twin": {
+        "guard_pass": true,
+        "primary_metric": 0.82,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 0.025304073157409828,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A_twin@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.7433333333333334,
+        "spread": 0.03666666666666667,
+        "n_seeds": 3,
+        "wall_time_sec": 0.029256321179370087,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_A": {
+        "guard_pass": true,
+        "primary_metric": 0.87,
+        "spread": 0.010000000000000009,
+        "n_seeds": 3,
+        "wall_time_sec": 0.46164952373752993,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_A@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.99,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 1.2577929692342877,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_A@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.96,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 0.9791036030898491,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_A@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.7133333333333334,
+        "spread": 0.053644923131436914,
+        "n_seeds": 3,
+        "wall_time_sec": 0.7092632685477535,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C": {
+        "guard_pass": true,
+        "primary_metric": 0.9,
+        "spread": 0.011547005383792526,
+        "n_seeds": 3,
+        "wall_time_sec": 0.061749654511610665,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C@n4_exact": {
+        "guard_pass": true,
+        "primary_metric": 0.95,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 0.05410897918045521,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.9433333333333334,
+        "spread": 0.00881917103688195,
+        "n_seeds": 3,
+        "wall_time_sec": 0.8023481632893285,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C_noisy@n4_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.91,
+        "spread": 0.010000000000000009,
+        "n_seeds": 3,
+        "wall_time_sec": 0.07334803727765878,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C_noisy@n6_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.9266666666666667,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 1.2521122231458623,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C_xy": {
+        "guard_pass": true,
+        "primary_metric": 0.65,
+        "spread": 0.02309401076758502,
+        "n_seeds": 3,
+        "wall_time_sec": 0.29551913278798264,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C_xy@n4_exact": {
+        "guard_pass": true,
+        "primary_metric": 0.7233333333333333,
+        "spread": 0.006666666666666673,
+        "n_seeds": 3,
+        "wall_time_sec": 0.27652977003405493,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C_xy@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.5933333333333333,
+        "spread": 0.012018504251546642,
+        "n_seeds": 3,
+        "wall_time_sec": 17.702271569830675,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C_xy_noisy@n4_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.61,
+        "spread": 0.01732050807568879,
+        "n_seeds": 3,
+        "wall_time_sec": 0.43739216060688096,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D2_C_xy_noisy@n6_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.6233333333333334,
+        "spread": 0.042557151116012354,
+        "n_seeds": 3,
+        "wall_time_sec": 27.463535827274125,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4d39b2e0e05d6f835410b458a51a68be53a633cc"
+      },
+      "D1_A@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.6533333333333333,
+        "spread": 0.020275875100994052,
+        "n_seeds": 3,
+        "wall_time_sec": 3.0231647457306585,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all": {
+        "guard_pass": true,
+        "primary_metric": 0.8133333333333334,
+        "spread": 0.02403700850309325,
+        "n_seeds": 3,
+        "wall_time_sec": 0.13277815096080303,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all@n4_s256": {
+        "guard_pass": true,
+        "primary_metric": 0.7833333333333333,
+        "spread": 0.017638342073763955,
+        "n_seeds": 3,
+        "wall_time_sec": 0.1346019639944037,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.7133333333333334,
+        "spread": 0.026034165586355507,
+        "n_seeds": 3,
+        "wall_time_sec": 10.962002486611405,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.6133333333333333,
+        "spread": 0.024037008503093284,
+        "n_seeds": 3,
+        "wall_time_sec": 7.406274571083486,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.5833333333333333,
+        "spread": 0.008819171036881977,
+        "n_seeds": 3,
+        "wall_time_sec": 4.8858700941006346,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all_noisy@n4_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.8033333333333333,
+        "spread": 0.023333333333333324,
+        "n_seeds": 3,
+        "wall_time_sec": 0.18662178112814823,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all_noisy@n4_s256_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.75,
+        "spread": 0.005773502691896263,
+        "n_seeds": 3,
+        "wall_time_sec": 0.19418657508989176,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all_noisy@n6_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.7166666666666667,
+        "spread": 0.008819171036881977,
+        "n_seeds": 3,
+        "wall_time_sec": 15.58108429145068,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all_twin": {
+        "guard_pass": true,
+        "primary_metric": 0.8266666666666667,
+        "spread": 0.006666666666666673,
+        "n_seeds": 3,
+        "wall_time_sec": 0.13448360469192266,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C_all_twin@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.77,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 10.90710309954981,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "a81da0a0f5d9c6888e1ec59384aca5ae9e7b23fd"
+      },
+      "D2_C@n4_s256": {
+        "guard_pass": true,
+        "primary_metric": 0.8833333333333333,
+        "spread": 0.027284509239574862,
+        "n_seeds": 3,
+        "wall_time_sec": 0.0550070283934474,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "ba34ed53cc312b41a0354527344b6cde69cad00b"
+      },
+      "D2_C@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.91,
+        "spread": 0.01527525231651948,
+        "n_seeds": 3,
+        "wall_time_sec": 0.5097908678775033,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "ba34ed53cc312b41a0354527344b6cde69cad00b"
+      },
+      "D2_C@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.8033333333333333,
+        "spread": 0.013333333333333308,
+        "n_seeds": 3,
+        "wall_time_sec": 0.3527080413574974,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "ba34ed53cc312b41a0354527344b6cde69cad00b"
+      },
+      "D2_C_noisy@n4_s256_p01_noisy": {
+        "guard_pass": true,
+        "primary_metric": 0.85,
+        "spread": 0.030550504633038926,
+        "n_seeds": 3,
+        "wall_time_sec": 0.07478032416353624,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "ba34ed53cc312b41a0354527344b6cde69cad00b"
+      },
+      "D2_C_twin": {
+        "guard_pass": true,
+        "primary_metric": 0.95,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 0.05397662054747343,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "ba34ed53cc312b41a0354527344b6cde69cad00b"
+      },
+      "D2_C_twin@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.95,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 0.7408777819946408,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "ba34ed53cc312b41a0354527344b6cde69cad00b"
+      },
+      "D2_C_twin@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.8966666666666667,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 0.49187664221972227,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "ba34ed53cc312b41a0354527344b6cde69cad00b"
+      },
+      "D2_C_twin@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.8133333333333334,
+        "spread": 0.006666666666666637,
+        "n_seeds": 3,
+        "wall_time_sec": 0.32718419656157494,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "ba34ed53cc312b41a0354527344b6cde69cad00b"
+      },
+      "BASE_3@n4_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.5233333333333333,
+        "spread": 0.016666666666666684,
+        "n_seeds": 3,
+        "wall_time_sec": 0.026985057940085728,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "BASE_7@n6": {
+        "guard_pass": true,
+        "primary_metric": 0.6033333333333333,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 2.9014129002268114,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "BASE_7@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.51,
+        "spread": 0.023094010767585053,
+        "n_seeds": 3,
+        "wall_time_sec": 0.7387577223901948,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "BASE_8@n4_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.55,
+        "spread": 0.02309401076758502,
+        "n_seeds": 3,
+        "wall_time_sec": 0.1074626175686717,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "BASE_8@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.7533333333333333,
+        "spread": 0.008819171036881977,
+        "n_seeds": 3,
+        "wall_time_sec": 1.8209830038249493,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "BASE_8@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.68,
+        "spread": 0.015275252316519444,
+        "n_seeds": 3,
+        "wall_time_sec": 1.4671038168792923,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "D1_A@n4_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.7266666666666667,
+        "spread": 0.006666666666666673,
+        "n_seeds": 3,
+        "wall_time_sec": 0.0383568499237299,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "D1_A@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.5966666666666667,
+        "spread": 0.020275875100994052,
+        "n_seeds": 3,
+        "wall_time_sec": 2.374790219590068,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "D1_A_twin@n6_ntr120": {
+        "guard_pass": true,
+        "primary_metric": 0.66,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 0.022803061331311863,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "D1_A_twin@n6_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.6166666666666667,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 0.01725741537908713,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "D2_A@n4_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.7733333333333333,
+        "spread": 0.0033333333333333366,
+        "n_seeds": 3,
+        "wall_time_sec": 0.47428045483926934,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "D2_C@n4_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.84,
+        "spread": 0.0,
+        "n_seeds": 3,
+        "wall_time_sec": 0.02032798466583093,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      },
+      "D2_C_twin@n4_ntr60": {
+        "guard_pass": true,
+        "primary_metric": 0.8733333333333333,
+        "spread": 0.006666666666666673,
+        "n_seeds": 3,
+        "wall_time_sec": 0.021096062225600083,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "5873ba5e4a8c3905992a4b47d80fa78f6e9a5d69"
+      }
+    },
+    "timing": [
+      {
+        "iter": 1,
+        "model_sec": 109.3,
+        "exec_sec": 68.4,
+        "status": "keep"
+      },
+      {
+        "iter": 2,
+        "model_sec": 89.7,
+        "exec_sec": 34.2,
+        "status": "keep"
+      },
+      {
+        "iter": 3,
+        "model_sec": 41.9,
+        "exec_sec": 3.3,
+        "status": "keep"
+      },
+      {
+        "iter": 4,
+        "model_sec": 51.4,
+        "exec_sec": 8.0,
+        "status": "keep"
+      }
+    ]
+  }
+}

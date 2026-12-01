@@ -1,0 +1,17 @@
+{
+  "guard_pass": true,
+  "guard_reason": "ok",
+  "primary_metric": 0.52,
+  "direction": "higher_is_better",
+  "wall_time_sec": 61.10106344893575,
+  "secondary_metrics": {
+    "n_eval": 100,
+    "n_correct": 52,
+    "n_qubits": 4,
+    "depth": 14,
+    "two_qubit_gates": 8,
+    "shots": 1024
+  },
+  "status": "ok",
+  "repaired": false
+}

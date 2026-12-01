@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "who": "auditor_01 (agy/neon)",
+      "text": "src/models/d1a_local_ablation.py:30-56 repeats identical local Pauli bases across matchings (12 vs 8 distinct settings at n=4; 120 vs 32 at n=6), wasting 33% (n=4) and 73% (n=6) of shots and invalidating the empirical D1_A Bell-readout shot-efficiency advantage claim over matched-shot local measurement.",
+      "verdict": "인정",
+      "note": "D1_A_local runs 12 (n=4) / 120 (n=6) settings instead of 8 / 32 distinct bases, so D1_A's +11.7 pp lead at 256 shots does not establish a Bell-readout shot advantage; conclusion now states it is unestablished."
+    },
+    {
+      "who": "auditor_02 (codex/sol)",
+      "text": "The D1_A exact twin is an invalid accuracy upper bound. src/models/d1a_exact_twin.py:1–2 makes the claim, and research_runs/2026-12-01_noisy_vqc/04_main/results.tsv:16,27 records a direct counterexample.",
+      "verdict": "인정",
+      "note": "D1_A_twin is an exact-feature reference, not an accuracy bound (val D1_A 0.843 > twin 0.820); ceiling is BASE_1 = 1.0; comparisons unchanged since D1_A and twin agree within 2 pp."
+    },
+    {
+      "who": "auditor_02 (codex/sol)",
+      "text": "The D2_C score gap cannot establish an entanglement effect. src/models/d2c_fwht_parity.py:20–46 uses the generator pairing, src/models/d2c_unentangled_xy.py:22–49 changes the feature map, and research_runs/2026-12-01_noisy_vqc/04_main/final_test.json shows the same-pair classical twin outperforming D2_C at six qubits.",
+      "verdict": "인정",
+      "note": "D2_C's CNOTs sit on the generator's pairs; without them it falls to 0.723 at n=6 and its classical twin gives 0.907 vs 0.890, so D2_C is reported as prior-informed with no entanglement effect claimed."
+    }
+  ],
+  "unformatted": []
+}

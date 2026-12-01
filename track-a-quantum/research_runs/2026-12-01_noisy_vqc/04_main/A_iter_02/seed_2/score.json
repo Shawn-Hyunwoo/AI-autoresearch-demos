@@ -1,0 +1,164 @@
+{
+  "status": "ok",
+  "wall_time_sec": 16.84564132336527,
+  "cases": {
+    "D1_A@n6_ntr120": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.69,
+      "direction": "higher_is_better",
+      "wall_time_sec": 3.1153726195916533,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 69,
+        "n_qubits": 6,
+        "depth": 3,
+        "two_qubit_gates": 3,
+        "shots": 1024
+      }
+    },
+    "D2_C_all": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.86,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.13282549940049648,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 86,
+        "n_qubits": 4,
+        "depth": 4,
+        "two_qubit_gates": 2,
+        "shots": 1024
+      }
+    },
+    "D2_C_all@n4_s256": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.81,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.13279113080352545,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 81,
+        "n_qubits": 4,
+        "depth": 4,
+        "two_qubit_gates": 2,
+        "shots": 256
+      }
+    },
+    "D2_C_all@n6": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.67,
+      "direction": "higher_is_better",
+      "wall_time_sec": 11.222111348062754,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 67,
+        "n_qubits": 6,
+        "depth": 4,
+        "two_qubit_gates": 3,
+        "shots": 1024
+      }
+    },
+    "D2_C_all@n6_ntr120": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.66,
+      "direction": "higher_is_better",
+      "wall_time_sec": 7.591077044606209,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 66,
+        "n_qubits": 6,
+        "depth": 4,
+        "two_qubit_gates": 3,
+        "shots": 1024
+      }
+    },
+    "D2_C_all@n6_ntr60": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.6,
+      "direction": "higher_is_better",
+      "wall_time_sec": 4.966459034010768,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 60,
+        "n_qubits": 6,
+        "depth": 4,
+        "two_qubit_gates": 3,
+        "shots": 1024
+      }
+    },
+    "D2_C_all_noisy@n4_p01_noisy": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.76,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.18852135445922613,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 76,
+        "n_qubits": 4,
+        "depth": 4,
+        "two_qubit_gates": 2,
+        "shots": 1024
+      }
+    },
+    "D2_C_all_noisy@n4_s256_p01_noisy": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.76,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.20423645433038473,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 76,
+        "n_qubits": 4,
+        "depth": 4,
+        "two_qubit_gates": 2,
+        "shots": 256
+      }
+    },
+    "D2_C_all_noisy@n6_p01_noisy": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.73,
+      "direction": "higher_is_better",
+      "wall_time_sec": 15.946356523782015,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 73,
+        "n_qubits": 6,
+        "depth": 4,
+        "two_qubit_gates": 3,
+        "shots": 1024
+      }
+    },
+    "D2_C_all_twin": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.82,
+      "direction": "higher_is_better",
+      "wall_time_sec": 0.13562646601349115,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 82
+      }
+    },
+    "D2_C_all_twin@n6": {
+      "guard_pass": true,
+      "guard_reason": "ok",
+      "primary_metric": 0.77,
+      "direction": "higher_is_better",
+      "wall_time_sec": 11.218982502818108,
+      "secondary_metrics": {
+        "n_eval": 100,
+        "n_correct": 77
+      }
+    }
+  },
+  "repaired": false
+}
