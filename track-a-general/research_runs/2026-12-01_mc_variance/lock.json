@@ -1,0 +1,12 @@
+{
+  "research_runs/2026-12-01_mc_variance/evaluation/metrics.py": "6f41bc66c27e6138dbdd489d08d027526d42b3514422aa6a1d6c071b190b78c3",
+  "research_runs/2026-12-01_mc_variance/evaluation/test_gate.py": "95f224b9058ba779fe7b1487615262404b652180f9328581f4c2d62ff157819e",
+  "research_runs/2026-12-01_mc_variance/evaluation/prepare.py": "558266a8f623d50ce726357f02e5b7fc30f75129cfd8cf422ee04de63fbe4dd7",
+  "research_runs/2026-12-01_mc_variance/evaluation/inputs/dim_low/instances.json": "d9ac38711a6832c8bdcbe175830025cd6a687675c56324052898b0169d9e022b",
+  "research_runs/2026-12-01_mc_variance/evaluation/inputs/budget_small/instances.json": "b36c07133af4f0620b0e58403731f818dd833c26a9b0e58fda91c3f6a80af385",
+  "research_runs/2026-12-01_mc_variance/evaluation/inputs/budget_large/instances.json": "d6a18a64302140ee9f8f9ee89bc6e069b8a08eeac82233f90e6d259d7eac7e71",
+  "research_runs/2026-12-01_mc_variance/evaluation/inputs/osc_phase/instances.json": "c4bbf772d12d4ed6ae3ad25b18887454544e8a416f4fd7050c60564ac7b87f87",
+  "research_runs/2026-12-01_mc_variance/evaluation/inputs/main/instances.json": "317e69b544fba4fc92f7d739594e437030cd74fac9adf6bb85e1ceb99b93c675",
+  "research_runs/2026-12-01_mc_variance/evaluation/inputs/dim_high/instances.json": "e55f6c2f8f7e795e8183d57722e2dba4bd8c90a76de0987b4deeb8f3b8d3b094",
+  "research_runs/2026-12-01_mc_variance/evaluation/inputs/budget_nonpow2/instances.json": "d31070acb1e77ed05d5e2dd6aaac4c7f135335ea340c9b47ae799203b463ce68"
+}

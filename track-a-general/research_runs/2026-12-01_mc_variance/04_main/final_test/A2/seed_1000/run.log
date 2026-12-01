@@ -1,0 +1,11 @@
+sobol_r8 main seed=1000: 21 instances in 3.3s
+sobol_r8 osc_phase seed=1000: 16 instances in 2.6s
+sobol_r8 dim_high seed=1000: 14 instances in 11.0s
+sobol_r8 dim_low seed=1000: 14 instances in 0.7s
+plain dim_low seed=1000: 14 instances in 0.1s
+sobol dim_low seed=1000: 14 instances in 0.2s
+antithetic dim_low seed=1000: 14 instances in 0.1s
+rm_orbit dim_low seed=1000: 14 instances in 0.1s
+random_orbit dim_low seed=1000: 14 instances in 0.1s
+d2a_cv dim_low seed=1000: 14 instances in 2.8s
+ols_cv_rqmc dim_low seed=1000: 14 instances in 1.3s

@@ -1,0 +1,107 @@
+{
+  "status": "ok",
+  "cases": {
+    "BASE_3_sobol": {
+      "guard_pass": true,
+      "primary_metric": 0.02438731146554955,
+      "spread": 0.0004945556650766909,
+      "n_seeds": 3,
+      "wall_time_sec": 0.6834785916532079,
+      "guard_reason": ""
+    },
+    "BASE_3_sobol@dim_high": {
+      "guard_pass": true,
+      "primary_metric": 0.07844345107295272,
+      "spread": 0.002713584688227833,
+      "n_seeds": 3,
+      "wall_time_sec": 3.2708991039544344,
+      "guard_reason": ""
+    },
+    "BASE_3_sobol@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.0025249378237669697,
+      "spread": 0.00047770288284570804,
+      "n_seeds": 3,
+      "wall_time_sec": 0.1547626464938124,
+      "guard_reason": ""
+    },
+    "BASE_3_sobol@osc_phase": {
+      "guard_pass": true,
+      "primary_metric": 0.24708308200173765,
+      "spread": 0.0061123060373648895,
+      "n_seeds": 3,
+      "wall_time_sec": 0.4270107575381796,
+      "guard_reason": ""
+    },
+    "CTRL_D1_B_sobol": {
+      "guard_pass": true,
+      "primary_metric": 0.13523739668895,
+      "spread": 0.0039938867638535215,
+      "n_seeds": 3,
+      "wall_time_sec": 0.7364206844940782,
+      "guard_reason": ""
+    },
+    "CTRL_D1_B_sobol@dim_high": {
+      "guard_pass": true,
+      "primary_metric": 0.9640288510481956,
+      "spread": 0.004563385730644521,
+      "n_seeds": 3,
+      "wall_time_sec": 2.802524568823477,
+      "guard_reason": ""
+    },
+    "CTRL_D1_B_sobol@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.007671158208464757,
+      "spread": 0.0006380546656220797,
+      "n_seeds": 3,
+      "wall_time_sec": 0.17629258645077547,
+      "guard_reason": ""
+    },
+    "CTRL_D1_B_sobol@osc_phase": {
+      "guard_pass": true,
+      "primary_metric": 0.4026829892172159,
+      "spread": 0.006815710653026615,
+      "n_seeds": 3,
+      "wall_time_sec": 0.4537240322679281,
+      "guard_reason": ""
+    },
+    "D1_B_sobol": {
+      "guard_pass": true,
+      "primary_metric": 0.07925993092259037,
+      "spread": 0.0022130349428248273,
+      "n_seeds": 3,
+      "wall_time_sec": 0.8662383810927471,
+      "guard_reason": ""
+    },
+    "D1_B_sobol@dim_high": {
+      "guard_pass": true,
+      "primary_metric": 0.4951850882605691,
+      "spread": 0.009022389216744907,
+      "n_seeds": 3,
+      "wall_time_sec": 4.355955189714829,
+      "guard_reason": ""
+    },
+    "D1_B_sobol@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.005306255026752693,
+      "spread": 0.0003211482743021821,
+      "n_seeds": 3,
+      "wall_time_sec": 0.19490295089781284,
+      "guard_reason": ""
+    },
+    "D1_B_sobol@osc_phase": {
+      "guard_pass": true,
+      "primary_metric": 0.2728963361342574,
+      "spread": 0.0018249620480962712,
+      "n_seeds": 3,
+      "wall_time_sec": 0.6097846804186702,
+      "guard_reason": ""
+    }
+  },
+  "guard_pass": true,
+  "guard_reason": "",
+  "seed_parallel": 2,
+  "seeds_rerun_alone": [],
+  "model_sec": 61.0,
+  "exec_sec": 44.1
+}

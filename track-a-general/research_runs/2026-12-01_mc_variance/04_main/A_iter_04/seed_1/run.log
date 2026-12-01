@@ -1,0 +1,12 @@
+rm_orbit_sobol main seed=1: 21 instances in 0.9s
+random_orbit_sobol main seed=1: 21 instances in 0.7s
+antithetic_sobol main seed=1: 21 instances in 0.7s
+rm_orbit_sobol osc_phase seed=1: 16 instances in 0.6s
+random_orbit_sobol osc_phase seed=1: 16 instances in 0.4s
+antithetic_sobol osc_phase seed=1: 16 instances in 0.4s
+rm_orbit_sobol dim_high seed=1: 14 instances in 4.4s
+random_orbit_sobol dim_high seed=1: 14 instances in 2.8s
+antithetic_sobol dim_high seed=1: 14 instances in 3.3s
+rm_orbit_sobol dim_low seed=1: 14 instances in 0.2s
+random_orbit_sobol dim_low seed=1: 14 instances in 0.2s
+antithetic_sobol dim_low seed=1: 14 instances in 0.2s

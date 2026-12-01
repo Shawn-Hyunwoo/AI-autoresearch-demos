@@ -1,0 +1,283 @@
+{
+  "status": "ok",
+  "cases": {
+    "BASE_1@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 0.9733956078975621,
+      "spread": 0.015302325906142318,
+      "n_seeds": 3,
+      "wall_time_sec": 0.8843283482516805,
+      "guard_reason": ""
+    },
+    "BASE_1@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.9739257677154345,
+      "spread": 0.012385254915820878,
+      "n_seeds": 3,
+      "wall_time_sec": 0.16671411413699389,
+      "guard_reason": ""
+    },
+    "BASE_1@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 0.9814186415669307,
+      "spread": 0.025070510295465427,
+      "n_seeds": 3,
+      "wall_time_sec": 0.02256704152872165,
+      "guard_reason": ""
+    },
+    "BASE_2@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 0.004663190519633603,
+      "spread": 0.00023417597638631085,
+      "n_seeds": 3,
+      "wall_time_sec": 1.080046352930367,
+      "guard_reason": ""
+    },
+    "BASE_2@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.05206372711379627,
+      "spread": 0.0016781133496917538,
+      "n_seeds": 3,
+      "wall_time_sec": 0.32196996826678514,
+      "guard_reason": ""
+    },
+    "BASE_2@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 0.10407123195313471,
+      "spread": 0.0021750649861836504,
+      "n_seeds": 3,
+      "wall_time_sec": 0.22364040184766054,
+      "guard_reason": ""
+    },
+    "BASE_2_R8@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 0.02066326298121926,
+      "spread": 0.0010063300713382983,
+      "n_seeds": 3,
+      "wall_time_sec": 2.399419516324997,
+      "guard_reason": ""
+    },
+    "BASE_2_R8@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.14113708299841346,
+      "spread": 0.003552051985002843,
+      "n_seeds": 3,
+      "wall_time_sec": 1.607780453749001,
+      "guard_reason": ""
+    },
+    "BASE_2_R8@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 0.27043404190797843,
+      "spread": 0.009567243234087903,
+      "n_seeds": 3,
+      "wall_time_sec": 1.5169790678968031,
+      "guard_reason": ""
+    },
+    "BASE_3@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 0.6700594277760302,
+      "spread": 0.003414569137325677,
+      "n_seeds": 3,
+      "wall_time_sec": 1.16508974848936,
+      "guard_reason": ""
+    },
+    "BASE_3@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.5908043899418485,
+      "spread": 0.02614440249179777,
+      "n_seeds": 3,
+      "wall_time_sec": 0.15822236612439156,
+      "guard_reason": ""
+    },
+    "BASE_3@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 0.5908850521891139,
+      "spread": 0.007738228593981136,
+      "n_seeds": 3,
+      "wall_time_sec": 0.020181606523692608,
+      "guard_reason": ""
+    },
+    "BASE_4@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 0.0996228772731616,
+      "spread": 0.0015171870465651883,
+      "n_seeds": 3,
+      "wall_time_sec": 2.0193582378948727,
+      "guard_reason": ""
+    },
+    "BASE_4@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.13214113631897428,
+      "spread": 0.0021645266044602535,
+      "n_seeds": 3,
+      "wall_time_sec": 0.40471717280646163,
+      "guard_reason": ""
+    },
+    "BASE_4@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 0.22911550613082501,
+      "spread": 0.003995485797253247,
+      "n_seeds": 3,
+      "wall_time_sec": 0.07459947373718023,
+      "guard_reason": ""
+    },
+    "BASE_6_RQMC": {
+      "guard_pass": true,
+      "primary_metric": 0.0061388073604286475,
+      "spread": 0.00019324363230373344,
+      "n_seeds": 3,
+      "wall_time_sec": 6.523664655784766,
+      "guard_reason": ""
+    },
+    "BASE_6_RQMC@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 0.002962732987117297,
+      "spread": 4.534131459581838e-05,
+      "n_seeds": 3,
+      "wall_time_sec": 9.99172112904489,
+      "guard_reason": ""
+    },
+    "BASE_6_RQMC@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.012664314591371427,
+      "spread": 0.0002377759002883951,
+      "n_seeds": 3,
+      "wall_time_sec": 2.290145319265624,
+      "guard_reason": ""
+    },
+    "BASE_6_RQMC@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 0.02887949760471427,
+      "spread": 0.00011136997325582127,
+      "n_seeds": 3,
+      "wall_time_sec": 0.6088169645518064,
+      "guard_reason": ""
+    },
+    "BASE_6_RQMC@dim_high": {
+      "guard_pass": true,
+      "primary_metric": 0.02325498731659384,
+      "spread": 0.00025615621036977586,
+      "n_seeds": 3,
+      "wall_time_sec": 50.59174914471805,
+      "guard_reason": ""
+    },
+    "BASE_6_RQMC@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.00042232006494910014,
+      "spread": 2.4275151939874267e-05,
+      "n_seeds": 3,
+      "wall_time_sec": 0.6544604919229945,
+      "guard_reason": ""
+    },
+    "BASE_6_RQMC@osc_phase": {
+      "guard_pass": true,
+      "primary_metric": 0.20049033631495025,
+      "spread": 0.004146323861764399,
+      "n_seeds": 3,
+      "wall_time_sec": 5.800637800556918,
+      "guard_reason": ""
+    },
+    "CTRL_D1_B@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 1.5501184819200355,
+      "spread": 0.02111338973656803,
+      "n_seeds": 3,
+      "wall_time_sec": 0.7999738038827976,
+      "guard_reason": ""
+    },
+    "CTRL_D1_B@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 1.176913566849603,
+      "spread": 0.017222961167934304,
+      "n_seeds": 3,
+      "wall_time_sec": 0.16585431868831316,
+      "guard_reason": ""
+    },
+    "CTRL_D1_B@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 1.199030866241721,
+      "spread": 0.013427008179598337,
+      "n_seeds": 3,
+      "wall_time_sec": 0.028324640356004238,
+      "guard_reason": ""
+    },
+    "CTRL_D2_A@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 0.008066106508395088,
+      "spread": 0.0002217794307478082,
+      "n_seeds": 3,
+      "wall_time_sec": 11.266980038955808,
+      "guard_reason": ""
+    },
+    "CTRL_D2_A@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.02292761636327065,
+      "spread": 0.0007775694162670955,
+      "n_seeds": 3,
+      "wall_time_sec": 3.3493845217550793,
+      "guard_reason": ""
+    },
+    "CTRL_D2_A@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 0.056287358013452186,
+      "spread": 0.0016007154853762981,
+      "n_seeds": 3,
+      "wall_time_sec": 1.9134124812359612,
+      "guard_reason": ""
+    },
+    "D1_B@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 1.3338081271175848,
+      "spread": 0.02788190701749742,
+      "n_seeds": 3,
+      "wall_time_sec": 1.0427815200140078,
+      "guard_reason": ""
+    },
+    "D1_B@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.9526432790455568,
+      "spread": 0.016993982067647188,
+      "n_seeds": 3,
+      "wall_time_sec": 0.2109178677201271,
+      "guard_reason": ""
+    },
+    "D1_B@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 1.0405581988325676,
+      "spread": 0.018023616851562115,
+      "n_seeds": 3,
+      "wall_time_sec": 0.07011160223434369,
+      "guard_reason": ""
+    },
+    "D2_A@budget_large": {
+      "guard_pass": true,
+      "primary_metric": 0.017981082239323563,
+      "spread": 0.0010554266444200199,
+      "n_seeds": 3,
+      "wall_time_sec": 39.247591639868915,
+      "guard_reason": ""
+    },
+    "D2_A@budget_nonpow2": {
+      "guard_pass": true,
+      "primary_metric": 0.10802426808872621,
+      "spread": 0.0040259431576454745,
+      "n_seeds": 3,
+      "wall_time_sec": 8.196150651512047,
+      "guard_reason": ""
+    },
+    "D2_A@budget_small": {
+      "guard_pass": true,
+      "primary_metric": 0.24742552641082347,
+      "spread": 0.008547653904227856,
+      "n_seeds": 3,
+      "wall_time_sec": 3.06467432808131,
+      "guard_reason": ""
+    }
+  },
+  "guard_pass": true,
+  "guard_reason": "",
+  "seed_parallel": 1,
+  "seeds_rerun_alone": [],
+  "model_sec": 67.9,
+  "exec_sec": 529.9
+}

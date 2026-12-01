@@ -1,0 +1,99 @@
+{
+  "status": "ok",
+  "cases": {
+    "BASE_1@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.9497681876257562,
+      "spread": 0.028109854052180173,
+      "n_seeds": 3,
+      "wall_time_sec": 0.07851550728082657,
+      "guard_reason": ""
+    },
+    "BASE_2@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.0007128553131217273,
+      "spread": 8.160267534441675e-05,
+      "n_seeds": 3,
+      "wall_time_sec": 0.16424368942777315,
+      "guard_reason": ""
+    },
+    "BASE_2_R8": {
+      "guard_pass": true,
+      "primary_metric": 0.051740570176313845,
+      "spread": 0.0009048652618938627,
+      "n_seeds": 3,
+      "wall_time_sec": 3.3430727639546,
+      "guard_reason": ""
+    },
+    "BASE_2_R8@dim_high": {
+      "guard_pass": true,
+      "primary_metric": 0.11986913758484155,
+      "spread": 0.003661393823418773,
+      "n_seeds": 3,
+      "wall_time_sec": 11.072541747242212,
+      "guard_reason": ""
+    },
+    "BASE_2_R8@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.009626580157983056,
+      "spread": 0.00028437796949600745,
+      "n_seeds": 3,
+      "wall_time_sec": 0.708697690628469,
+      "guard_reason": ""
+    },
+    "BASE_2_R8@osc_phase": {
+      "guard_pass": true,
+      "primary_metric": 0.3197316386945888,
+      "spread": 0.006493159091888371,
+      "n_seeds": 3,
+      "wall_time_sec": 2.75996767077595,
+      "guard_reason": ""
+    },
+    "BASE_3@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.7492389777486054,
+      "spread": 0.00929364077230461,
+      "n_seeds": 3,
+      "wall_time_sec": 0.07713365585853656,
+      "guard_reason": ""
+    },
+    "CTRL_D1_B@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 1.0733384437526061,
+      "spread": 0.022235403717000456,
+      "n_seeds": 3,
+      "wall_time_sec": 0.09471849321077268,
+      "guard_reason": ""
+    },
+    "CTRL_D2_A@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.0026648927960942438,
+      "spread": 7.2008243631346e-05,
+      "n_seeds": 3,
+      "wall_time_sec": 1.2621149724970262,
+      "guard_reason": ""
+    },
+    "D1_B@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.9115700650396579,
+      "spread": 0.001881297116037791,
+      "n_seeds": 3,
+      "wall_time_sec": 0.09650143763671319,
+      "guard_reason": ""
+    },
+    "D2_A@dim_low": {
+      "guard_pass": true,
+      "primary_metric": 0.007188581988925706,
+      "spread": 0.00012546116042991585,
+      "n_seeds": 3,
+      "wall_time_sec": 2.883727641776204,
+      "guard_reason": ""
+    }
+  },
+  "guard_pass": true,
+  "guard_reason": "",
+  "seed_parallel": 2,
+  "seeds_rerun_alone": [],
+  "model_sec": 110.8,
+  "exec_sec": 59.0
+}

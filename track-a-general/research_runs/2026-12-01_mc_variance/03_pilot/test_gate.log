@@ -1,0 +1,27 @@
+[prepare.py rc=0]
+main: dev 21 instances, final 21 instances
+dim_low: dev 14 instances, final 14 instances
+dim_high: dev 14 instances, final 14 instances
+budget_small: dev 14 instances, final 14 instances
+budget_large: dev 14 instances, final 14 instances
+budget_nonpow2: dev 14 instances, final 14 instances
+osc_phase: dev 16 instances, final 16 instances
+
+[test_gate.py rc=0]
+plain main seed=0: 21 instances in 0.4s
+sobol main seed=0: 21 instances in 0.7s
+PASS (a) correct result passes, primary=0.0989438998090283
+PASS (b) rejects nan estimate: dev-main-smooth_product-d4-0: estimates missing, wrong count, non-float or non-finite
+PASS (b) rejects inf estimate: dev-main-smooth_product-d16-0: estimates missing, wrong count, non-float or non-finite
+PASS (b) rejects string estimate: dev-main-smooth_product-d32-0: estimates missing, wrong count, non-float or non-finite
+PASS (b) rejects over budget by one: dev-main-smooth_product-d32-0: n_evals missing or exceeds budget n_samples=4096
+PASS (b) rejects missing n_evals: dev-main-oscillatory_sum-d4-0: n_evals missing or exceeds budget n_samples=4096
+PASS (b) rejects too few replicates: dev-main-oscillatory_sum-d16-0: estimates missing, wrong count, non-float or non-finite
+PASS (b) rejects missing instance: instance ids differ from reference
+PASS (b) rejects duplicate instance: instance ids differ from reference
+PASS (b) rejects stale ids (other split): instance ids differ from reference
+PASS (b) rejects truncated json: result file is not valid JSON with instances[].id
+PASS (b) rejects missing result file
+PASS (c) plain MC ratio ~1: 1.003
+PASS (c) Sobol' beats plain MC: geomean 0.014, smooth_product d4 ratio 0.0001
+GATE OK

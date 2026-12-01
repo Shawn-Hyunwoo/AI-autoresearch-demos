@@ -1,0 +1,965 @@
+{
+  "run_id": "2026-12-01_mc_variance",
+  "status": "PUSHING",
+  "phase": "final",
+  "done": [
+    "workspace",
+    "recon",
+    "ideation",
+    "pilot",
+    "gate_pilot",
+    "track_A",
+    "final_test_A",
+    "audit"
+  ],
+  "calls": {
+    "sonnet": 1,
+    "claude": 10,
+    "opus": 9,
+    "sol": 3,
+    "codex": 3,
+    "neon": 7,
+    "agy": 7
+  },
+  "exhausted": [],
+  "slots": {},
+  "locks": {
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/metrics.py": "6f41bc66c27e6138dbdd489d08d027526d42b3514422aa6a1d6c071b190b78c3",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/test_gate.py": "95f224b9058ba779fe7b1487615262404b652180f9328581f4c2d62ff157819e",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/prepare.py": "558266a8f623d50ce726357f02e5b7fc30f75129cfd8cf422ee04de63fbe4dd7",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/inputs/dim_low/instances.json": "d9ac38711a6832c8bdcbe175830025cd6a687675c56324052898b0169d9e022b",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/inputs/budget_small/instances.json": "b36c07133af4f0620b0e58403731f818dd833c26a9b0e58fda91c3f6a80af385",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/inputs/budget_large/instances.json": "d6a18a64302140ee9f8f9ee89bc6e069b8a08eeac82233f90e6d259d7eac7e71",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/inputs/osc_phase/instances.json": "c4bbf772d12d4ed6ae3ad25b18887454544e8a416f4fd7050c60564ac7b87f87",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/inputs/main/instances.json": "317e69b544fba4fc92f7d739594e437030cd74fac9adf6bb85e1ceb99b93c675",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/inputs/dim_high/instances.json": "e55f6c2f8f7e795e8183d57722e2dba4bd8c90a76de0987b4deeb8f3b8d3b094",
+    "repo/research_runs/2026-12-01_mc_variance/evaluation/inputs/budget_nonpow2/instances.json": "d31070acb1e77ed05d5e2dd6aaac4c7f135335ea340c9b47ae799203b463ce68",
+    "hidden/dim_low/reference.json": "0164b9e6b2c817df8b9c323d1a1bc7fda08669e75aa052cf3e12378075c44f9d",
+    "hidden/budget_small/reference.json": "54554ee1865fe0bd3e5a6e229a2b51f18d3fb86f09a181543af5cf2770937dd9",
+    "hidden/budget_large/reference.json": "2bb12169c84af77aca0adc3e0a0841d6870c84eca782fc6b9789ca47fdf44558",
+    "hidden/osc_phase/reference.json": "e89e4114cd1f17d2c1fad4309c0f0d021491eddc520f6a9738ac457280fd772c",
+    "hidden/main/reference.json": "9d1b5fcaf314d78e49a455d385bbc3c68ce7257db0187db37206000b86ddacac",
+    "hidden/dim_high/reference.json": "3b0ce9eca7a1a021e2f6ae06a038750d1e126a5f83ba2840220c12168f33a46c",
+    "hidden/budget_nonpow2/reference.json": "e7d6142ea2b68fa877565f56e992e6a1569a67c1d7ea1a3b7cd822d09dfc39b6",
+    "hidden/final/dim_low/reference.json": "1bf0d56b8e88ccd50d56fb4f804bc0124299997491ccbeb91ac2c2104bfc5470",
+    "hidden/final/budget_small/reference.json": "851cdb7fca43e06f14747b6e5c7999c1000e6b9df19635b2aca14b2275822446",
+    "hidden/final/budget_large/reference.json": "7f88c1e8ed634b2d670358faa2cf5485bfdecddbccdbb555393bf976c7cee5ba",
+    "hidden/final/osc_phase/reference.json": "a0edaa0f6465b98eb9ae4b7e3e9245af690b605c695e163a821ee09cc01fec7e",
+    "hidden/final/main/reference.json": "57f844a30b77214db027975799bbdfbd5b29909d117c01435661f219ec1d6225",
+    "hidden/final/dim_high/reference.json": "0b90d824530d84d8dede95ea962425acb8ecc69a85522141da9df07f3e63b8fa",
+    "hidden/final/budget_nonpow2/reference.json": "b3a9ec3a9c9f24caf2dc98f525e3114e084cb7d86a209ef6a4885b95aa31e474",
+    "hidden/final/inputs/dim_low/instances.json": "5fc3d5dacbc50f50493d0bb24b1128d5a83a0d138b0a339d3ab8cafb997e2a72",
+    "hidden/final/inputs/budget_small/instances.json": "1d708ec88a40f870f9b50650ff84e28d7d282ad45442cc8a58113c3023e50d82",
+    "hidden/final/inputs/budget_large/instances.json": "a5e7e2bf87ebea363e7f56c241df8846d3c9b0379e18f002710648469f1be798",
+    "hidden/final/inputs/osc_phase/instances.json": "d1f667ed510daf51621caa002daff42464aa5835044e611ad64f141fab710ee1",
+    "hidden/final/inputs/main/instances.json": "bb124b3ce09a819401ca530b82be1cd0bd54d519358b57fbc41ab2ab585d934f",
+    "hidden/final/inputs/dim_high/instances.json": "9c1a8de5acb97c1399d7bbef80418bf621d9d3a0c063169441ea5a35e1fab9bf",
+    "hidden/final/inputs/budget_nonpow2/instances.json": "7e4f9a97f848d96535c5585d45ae719d9be89b3a7732dfbff204d6ed7fbd252c"
+  },
+  "base_commit": "24e62747875f12cce034e4175bd704184fd940f1",
+  "best_commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a",
+  "phase_sec": {
+    "workspace": 4.769495725631714,
+    "recon": 505.71248149871826,
+    "ideation": 360.4539179801941,
+    "pilot": 1144.9015879631042,
+    "gate_pilot": 67.07574558258057,
+    "track_A": 1496.207380771637,
+    "final_test_A": 1208.299961566925,
+    "audit": 932.4624834060669
+  },
+  "ideation": {
+    "round": 1,
+    "threads": [
+      {
+        "n": 1,
+        "critic": 0,
+        "open": false,
+        "verdicts": {
+          "D1_A": {
+            "id": "D1_A",
+            "verdict": "reject",
+            "reason": "Within-orbit spread can favor plain MC by construction, so the pilot cannot reliably select the lowest-variance group at equal cost.",
+            "round": 1
+          },
+          "D1_B": {
+            "id": "D1_B",
+            "verdict": "accept",
+            "reason": "Exact parity cancellation yields an independently checkable variance prediction, with a practical random-mask control and a measurable failure regime.",
+            "round": 1
+          },
+          "D1_C": {
+            "id": "D1_C",
+            "verdict": "reject",
+            "reason": "The diagnostic and decision rule are unspecified, and the remaining budget leaves the selected Sobol branch without a defined balanced design.",
+            "round": 1
+          }
+        },
+        "dsess": {
+          "history": "<repo>/research_runs/2026-12-01_mc_variance/02_ideation/t01_diverger.history.md",
+          "provider": "claude",
+          "model": "opus",
+          "id": "55e13bad-78b7-4dbd-8723-9c8c6233074d"
+        },
+        "csess": {
+          "history": "<repo>/research_runs/2026-12-01_mc_variance/02_ideation/t01_critic.history.md",
+          "provider": "codex",
+          "model": "sol",
+          "id": "01a2309a-86f7-7653-b516-4834899715a1"
+        }
+      },
+      {
+        "n": 2,
+        "critic": 1,
+        "open": false,
+        "verdicts": {
+          "D2_A": {
+            "id": "D2_A",
+            "verdict": "accept",
+            "reason": "Plausible on the near-additive in-repo integrands; the pointwise-OLS control directly tests whether replicate-level shrinkage avoids the Hickernell-Lemieux-Owen RQMC degradation; kill_if is concrete, unbiasedness holds, and runs take seconds on CPU. Pilot should add an LHS baseline and a holdout integrand family outside the Legendre/Fourier dictionary.",
+            "round": 1
+          },
+          "D2_B": {
+            "id": "D2_B",
+            "verdict": "reject",
+            "reason": "Kill bar is trivial (2x over plain MC on a nearly linear smooth_product); the gamma/d scaling makes the kernel close to additive at high d, which undercuts its all-order-interaction claim; overlaps with kernel control functionals / kernel quadrature and is largely redundant with D2_A while adding three tuning knobs.",
+            "round": 1
+          },
+          "D2_C": {
+            "id": "D2_C",
+            "verdict": "reject",
+            "reason": "Core premise is false: for an even link around the cube center, symmetry under u -> 1-u forces every SIR slice mean to 1/2*1, so SIR fails exactly in the even-phase oscillatory regime it targets; where it works, a least-squares direction does the same and no such control is included; kill_if leaves the phase unspecified and the ridge dictionary hard-codes the test families' functional forms.",
+            "round": 1
+          }
+        },
+        "dsess": {
+          "history": "<repo>/research_runs/2026-12-01_mc_variance/02_ideation/t02_diverger.history.md",
+          "provider": "agy",
+          "model": "neon",
+          "id": "1cf0e5a3-7a32-4750-8d63-369c6befcb60"
+        },
+        "csess": {
+          "history": "<repo>/research_runs/2026-12-01_mc_variance/02_ideation/t02_critic.history.md",
+          "provider": "claude",
+          "model": "opus",
+          "id": "3671293c-dfad-4ba5-84e7-c527aa1be68b"
+        }
+      }
+    ]
+  },
+  "wait_sec": 423.5411343574524,
+  "track_A": {
+    "iter": 4,
+    "stale": 0,
+    "best_metric": null,
+    "advice": "없음",
+    "cases": {
+      "BASE_1": {
+        "guard_pass": true,
+        "primary_metric": 0.9794958727218545,
+        "spread": 0.013403168612133538,
+        "n_seeds": 3,
+        "wall_time_sec": 0.41197145854433376,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_1@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.962860267595893,
+        "spread": 0.03643752495305368,
+        "n_seeds": 3,
+        "wall_time_sec": 1.332538381839792,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_1@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.9686803081349277,
+        "spread": 0.016462646642057113,
+        "n_seeds": 3,
+        "wall_time_sec": 0.14023255556821823,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_2": {
+        "guard_pass": true,
+        "primary_metric": 0.013665492931778418,
+        "spread": 0.0005566150941599357,
+        "n_seeds": 3,
+        "wall_time_sec": 0.6766669570157925,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_2@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.05665680587031958,
+        "spread": 0.0009744883428846376,
+        "n_seeds": 3,
+        "wall_time_sec": 2.78553950941811,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_2@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.20050082044637432,
+        "spread": 0.004140471366263811,
+        "n_seeds": 3,
+        "wall_time_sec": 0.4383209173878034,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_3": {
+        "guard_pass": true,
+        "primary_metric": 0.628629468302021,
+        "spread": 0.0108202515585988,
+        "n_seeds": 3,
+        "wall_time_sec": 0.5838526828835408,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_3@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.6217741376675453,
+        "spread": 0.018734314451223786,
+        "n_seeds": 3,
+        "wall_time_sec": 2.0809988075246415,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_3@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.777761056899106,
+        "spread": 0.017174436242008054,
+        "n_seeds": 3,
+        "wall_time_sec": 0.2542336191982031,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "CTRL_D1_B": {
+        "guard_pass": true,
+        "primary_metric": 1.2984323831002615,
+        "spread": 0.019095167616265844,
+        "n_seeds": 3,
+        "wall_time_sec": 0.391976712582012,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "CTRL_D1_B@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 2.2358682323250028,
+        "spread": 0.08979508885485009,
+        "n_seeds": 3,
+        "wall_time_sec": 1.6274664249892037,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "CTRL_D1_B@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.8646046546352095,
+        "spread": 0.00907200370850074,
+        "n_seeds": 3,
+        "wall_time_sec": 0.129222239057223,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "CTRL_D2_A": {
+        "guard_pass": true,
+        "primary_metric": 0.015726168204764784,
+        "spread": 0.00012399101407739002,
+        "n_seeds": 3,
+        "wall_time_sec": 9.309393558651209,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "CTRL_D2_A@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.037506245314059716,
+        "spread": 0.0008190993680106961,
+        "n_seeds": 3,
+        "wall_time_sec": 59.158546726219356,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "CTRL_D2_A@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.3201819117557092,
+        "spread": 0.006290160426583859,
+        "n_seeds": 3,
+        "wall_time_sec": 8.095851767187318,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "D1_B": {
+        "guard_pass": true,
+        "primary_metric": 1.080201783703214,
+        "spread": 0.014666889988478485,
+        "n_seeds": 3,
+        "wall_time_sec": 0.646764548184971,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "D1_B@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 1.7994156323668504,
+        "spread": 0.07664047027931219,
+        "n_seeds": 3,
+        "wall_time_sec": 3.077660407560567,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "D1_B@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.6500856600112245,
+        "spread": 0.00569734675343443,
+        "n_seeds": 3,
+        "wall_time_sec": 0.41409311691919964,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "D2_A": {
+        "guard_pass": true,
+        "primary_metric": 0.04681329047595871,
+        "spread": 0.0012384613210815367,
+        "n_seeds": 3,
+        "wall_time_sec": 18.752309917782743,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "D2_A@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.11973087141456099,
+        "spread": 0.0035008552478188104,
+        "n_seeds": 3,
+        "wall_time_sec": 56.147789216289915,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "D2_A@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.31976012619708416,
+        "spread": 0.006498793768969068,
+        "n_seeds": 3,
+        "wall_time_sec": 17.075507533736527,
+        "guard_reason": "",
+        "attempt": "A1",
+        "commit": "4c146f4f3612a481d4542a49f27338c4232200d6"
+      },
+      "BASE_1@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.9497681876257562,
+        "spread": 0.028109854052180173,
+        "n_seeds": 3,
+        "wall_time_sec": 0.07851550728082657,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "BASE_2@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.0007128553131217273,
+        "spread": 8.160267534441675e-05,
+        "n_seeds": 3,
+        "wall_time_sec": 0.16424368942777315,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "BASE_2_R8": {
+        "guard_pass": true,
+        "primary_metric": 0.051740570176313845,
+        "spread": 0.0009048652618938627,
+        "n_seeds": 3,
+        "wall_time_sec": 3.3430727639546,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "BASE_2_R8@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.11986913758484155,
+        "spread": 0.003661393823418773,
+        "n_seeds": 3,
+        "wall_time_sec": 11.072541747242212,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "BASE_2_R8@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.009626580157983056,
+        "spread": 0.00028437796949600745,
+        "n_seeds": 3,
+        "wall_time_sec": 0.708697690628469,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "BASE_2_R8@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.3197316386945888,
+        "spread": 0.006493159091888371,
+        "n_seeds": 3,
+        "wall_time_sec": 2.75996767077595,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "BASE_3@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.7492389777486054,
+        "spread": 0.00929364077230461,
+        "n_seeds": 3,
+        "wall_time_sec": 0.07713365585853656,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "CTRL_D1_B@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 1.0733384437526061,
+        "spread": 0.022235403717000456,
+        "n_seeds": 3,
+        "wall_time_sec": 0.09471849321077268,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "CTRL_D2_A@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.0026648927960942438,
+        "spread": 7.2008243631346e-05,
+        "n_seeds": 3,
+        "wall_time_sec": 1.2621149724970262,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "D1_B@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.9115700650396579,
+        "spread": 0.001881297116037791,
+        "n_seeds": 3,
+        "wall_time_sec": 0.09650143763671319,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "D2_A@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.007188581988925706,
+        "spread": 0.00012546116042991585,
+        "n_seeds": 3,
+        "wall_time_sec": 2.883727641776204,
+        "guard_reason": "",
+        "attempt": "A2",
+        "commit": "e9c4f50923f196b15d149aee72765b4619623a00"
+      },
+      "BASE_1@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 0.9733956078975621,
+        "spread": 0.015302325906142318,
+        "n_seeds": 3,
+        "wall_time_sec": 0.8843283482516805,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_1@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.9739257677154345,
+        "spread": 0.012385254915820878,
+        "n_seeds": 3,
+        "wall_time_sec": 0.16671411413699389,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_1@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 0.9814186415669307,
+        "spread": 0.025070510295465427,
+        "n_seeds": 3,
+        "wall_time_sec": 0.02256704152872165,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_2@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 0.004663190519633603,
+        "spread": 0.00023417597638631085,
+        "n_seeds": 3,
+        "wall_time_sec": 1.080046352930367,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_2@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.05206372711379627,
+        "spread": 0.0016781133496917538,
+        "n_seeds": 3,
+        "wall_time_sec": 0.32196996826678514,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_2@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 0.10407123195313471,
+        "spread": 0.0021750649861836504,
+        "n_seeds": 3,
+        "wall_time_sec": 0.22364040184766054,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_2_R8@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 0.02066326298121926,
+        "spread": 0.0010063300713382983,
+        "n_seeds": 3,
+        "wall_time_sec": 2.399419516324997,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_2_R8@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.14113708299841346,
+        "spread": 0.003552051985002843,
+        "n_seeds": 3,
+        "wall_time_sec": 1.607780453749001,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_2_R8@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 0.27043404190797843,
+        "spread": 0.009567243234087903,
+        "n_seeds": 3,
+        "wall_time_sec": 1.5169790678968031,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_3@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 0.6700594277760302,
+        "spread": 0.003414569137325677,
+        "n_seeds": 3,
+        "wall_time_sec": 1.16508974848936,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_3@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.5908043899418485,
+        "spread": 0.02614440249179777,
+        "n_seeds": 3,
+        "wall_time_sec": 0.15822236612439156,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_3@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 0.5908850521891139,
+        "spread": 0.007738228593981136,
+        "n_seeds": 3,
+        "wall_time_sec": 0.020181606523692608,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_4@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 0.0996228772731616,
+        "spread": 0.0015171870465651883,
+        "n_seeds": 3,
+        "wall_time_sec": 2.0193582378948727,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_4@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.13214113631897428,
+        "spread": 0.0021645266044602535,
+        "n_seeds": 3,
+        "wall_time_sec": 0.40471717280646163,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_4@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 0.22911550613082501,
+        "spread": 0.003995485797253247,
+        "n_seeds": 3,
+        "wall_time_sec": 0.07459947373718023,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_6_RQMC": {
+        "guard_pass": true,
+        "primary_metric": 0.0061388073604286475,
+        "spread": 0.00019324363230373344,
+        "n_seeds": 3,
+        "wall_time_sec": 6.523664655784766,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_6_RQMC@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 0.002962732987117297,
+        "spread": 4.534131459581838e-05,
+        "n_seeds": 3,
+        "wall_time_sec": 9.99172112904489,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_6_RQMC@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.012664314591371427,
+        "spread": 0.0002377759002883951,
+        "n_seeds": 3,
+        "wall_time_sec": 2.290145319265624,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_6_RQMC@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 0.02887949760471427,
+        "spread": 0.00011136997325582127,
+        "n_seeds": 3,
+        "wall_time_sec": 0.6088169645518064,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_6_RQMC@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.02325498731659384,
+        "spread": 0.00025615621036977586,
+        "n_seeds": 3,
+        "wall_time_sec": 50.59174914471805,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_6_RQMC@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.00042232006494910014,
+        "spread": 2.4275151939874267e-05,
+        "n_seeds": 3,
+        "wall_time_sec": 0.6544604919229945,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_6_RQMC@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.20049033631495025,
+        "spread": 0.004146323861764399,
+        "n_seeds": 3,
+        "wall_time_sec": 5.800637800556918,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "CTRL_D1_B@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 1.5501184819200355,
+        "spread": 0.02111338973656803,
+        "n_seeds": 3,
+        "wall_time_sec": 0.7999738038827976,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "CTRL_D1_B@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 1.176913566849603,
+        "spread": 0.017222961167934304,
+        "n_seeds": 3,
+        "wall_time_sec": 0.16585431868831316,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "CTRL_D1_B@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 1.199030866241721,
+        "spread": 0.013427008179598337,
+        "n_seeds": 3,
+        "wall_time_sec": 0.028324640356004238,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "CTRL_D2_A@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 0.008066106508395088,
+        "spread": 0.0002217794307478082,
+        "n_seeds": 3,
+        "wall_time_sec": 11.266980038955808,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "CTRL_D2_A@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.02292761636327065,
+        "spread": 0.0007775694162670955,
+        "n_seeds": 3,
+        "wall_time_sec": 3.3493845217550793,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "CTRL_D2_A@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 0.056287358013452186,
+        "spread": 0.0016007154853762981,
+        "n_seeds": 3,
+        "wall_time_sec": 1.9134124812359612,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "D1_B@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 1.3338081271175848,
+        "spread": 0.02788190701749742,
+        "n_seeds": 3,
+        "wall_time_sec": 1.0427815200140078,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "D1_B@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.9526432790455568,
+        "spread": 0.016993982067647188,
+        "n_seeds": 3,
+        "wall_time_sec": 0.2109178677201271,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "D1_B@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 1.0405581988325676,
+        "spread": 0.018023616851562115,
+        "n_seeds": 3,
+        "wall_time_sec": 0.07011160223434369,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "D2_A@budget_large": {
+        "guard_pass": true,
+        "primary_metric": 0.017981082239323563,
+        "spread": 0.0010554266444200199,
+        "n_seeds": 3,
+        "wall_time_sec": 39.247591639868915,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "D2_A@budget_nonpow2": {
+        "guard_pass": true,
+        "primary_metric": 0.10802426808872621,
+        "spread": 0.0040259431576454745,
+        "n_seeds": 3,
+        "wall_time_sec": 8.196150651512047,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "D2_A@budget_small": {
+        "guard_pass": true,
+        "primary_metric": 0.24742552641082347,
+        "spread": 0.008547653904227856,
+        "n_seeds": 3,
+        "wall_time_sec": 3.06467432808131,
+        "guard_reason": "",
+        "attempt": "A3",
+        "commit": "3e9697a5450017ff859d1ed91b62c2dae9138839"
+      },
+      "BASE_3_sobol": {
+        "guard_pass": true,
+        "primary_metric": 0.02438731146554955,
+        "spread": 0.0004945556650766909,
+        "n_seeds": 3,
+        "wall_time_sec": 0.6834785916532079,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "BASE_3_sobol@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.07844345107295272,
+        "spread": 0.002713584688227833,
+        "n_seeds": 3,
+        "wall_time_sec": 3.2708991039544344,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "BASE_3_sobol@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.0025249378237669697,
+        "spread": 0.00047770288284570804,
+        "n_seeds": 3,
+        "wall_time_sec": 0.1547626464938124,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "BASE_3_sobol@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.24708308200173765,
+        "spread": 0.0061123060373648895,
+        "n_seeds": 3,
+        "wall_time_sec": 0.4270107575381796,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "CTRL_D1_B_sobol": {
+        "guard_pass": true,
+        "primary_metric": 0.13523739668895,
+        "spread": 0.0039938867638535215,
+        "n_seeds": 3,
+        "wall_time_sec": 0.7364206844940782,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "CTRL_D1_B_sobol@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.9640288510481956,
+        "spread": 0.004563385730644521,
+        "n_seeds": 3,
+        "wall_time_sec": 2.802524568823477,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "CTRL_D1_B_sobol@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.007671158208464757,
+        "spread": 0.0006380546656220797,
+        "n_seeds": 3,
+        "wall_time_sec": 0.17629258645077547,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "CTRL_D1_B_sobol@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.4026829892172159,
+        "spread": 0.006815710653026615,
+        "n_seeds": 3,
+        "wall_time_sec": 0.4537240322679281,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "D1_B_sobol": {
+        "guard_pass": true,
+        "primary_metric": 0.07925993092259037,
+        "spread": 0.0022130349428248273,
+        "n_seeds": 3,
+        "wall_time_sec": 0.8662383810927471,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "D1_B_sobol@dim_high": {
+        "guard_pass": true,
+        "primary_metric": 0.4951850882605691,
+        "spread": 0.009022389216744907,
+        "n_seeds": 3,
+        "wall_time_sec": 4.355955189714829,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "D1_B_sobol@dim_low": {
+        "guard_pass": true,
+        "primary_metric": 0.005306255026752693,
+        "spread": 0.0003211482743021821,
+        "n_seeds": 3,
+        "wall_time_sec": 0.19490295089781284,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      },
+      "D1_B_sobol@osc_phase": {
+        "guard_pass": true,
+        "primary_metric": 0.2728963361342574,
+        "spread": 0.0018249620480962712,
+        "n_seeds": 3,
+        "wall_time_sec": 0.6097846804186702,
+        "guard_reason": "",
+        "attempt": "A4",
+        "commit": "3138ea94f1344f7f3fc9d77cac103c81e0b8653a"
+      }
+    },
+    "timing": [
+      {
+        "iter": 1,
+        "model_sec": 37.7,
+        "exec_sec": 585.8,
+        "status": "keep"
+      },
+      {
+        "iter": 2,
+        "model_sec": 110.8,
+        "exec_sec": 59.0,
+        "status": "keep"
+      },
+      {
+        "iter": 3,
+        "model_sec": 67.9,
+        "exec_sec": 529.9,
+        "status": "keep"
+      },
+      {
+        "iter": 4,
+        "model_sec": 61.0,
+        "exec_sec": 44.1,
+        "status": "keep"
+      }
+    ]
+  }
+}

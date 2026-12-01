@@ -1,0 +1,196 @@
+{
+ "regime": "dim_low",
+ "n_reps": 32,
+ "instances": [
+  {
+   "id": "dev-dim_low-smooth_product-d2-0",
+   "family": "smooth_product",
+   "dim": 2,
+   "n_samples": 4096,
+   "params": {}
+  },
+  {
+   "id": "dev-dim_low-smooth_product-d4-0",
+   "family": "smooth_product",
+   "dim": 4,
+   "n_samples": 4096,
+   "params": {}
+  },
+  {
+   "id": "dev-dim_low-oscillatory_sum-d2-0",
+   "family": "oscillatory_sum",
+   "dim": 2,
+   "n_samples": 4096,
+   "params": {}
+  },
+  {
+   "id": "dev-dim_low-oscillatory_sum-d4-0",
+   "family": "oscillatory_sum",
+   "dim": 4,
+   "n_samples": 4096,
+   "params": {}
+  },
+  {
+   "id": "dev-dim_low-genz_oscillatory-d2-0",
+   "family": "genz_oscillatory",
+   "dim": 2,
+   "n_samples": 4096,
+   "params": {
+    "c": [
+     5.138675343288075,
+     3.060362145247081
+    ],
+    "w": 0.21108273486122675
+   }
+  },
+  {
+   "id": "dev-dim_low-genz_oscillatory-d4-0",
+   "family": "genz_oscillatory",
+   "dim": 4,
+   "n_samples": 4096,
+   "params": {
+    "c": [
+     1.8444234344025738,
+     3.028989513556863,
+     1.2062726806992767,
+     1.5029696959617984
+    ],
+    "w": 0.9563312073493949
+   }
+  },
+  {
+   "id": "dev-dim_low-genz_product_peak-d2-0",
+   "family": "genz_product_peak",
+   "dim": 2,
+   "n_samples": 4096,
+   "params": {
+    "a": [
+     3.959793179160535,
+     1.8767936669681016
+    ],
+    "w": [
+     0.3800383284878941,
+     0.32904133295635696
+    ]
+   }
+  },
+  {
+   "id": "dev-dim_low-genz_product_peak-d4-0",
+   "family": "genz_product_peak",
+   "dim": 4,
+   "n_samples": 4096,
+   "params": {
+    "a": [
+     0.8610736706669292,
+     1.3130605147809449,
+     2.22870659040252,
+     1.3415697485133002
+    ],
+    "w": [
+     0.38886987310444376,
+     0.0453381399015137,
+     0.3581946596047768,
+     0.12433834170278402
+    ]
+   }
+  },
+  {
+   "id": "dev-dim_low-genz_gaussian-d2-0",
+   "family": "genz_gaussian",
+   "dim": 2,
+   "n_samples": 4096,
+   "params": {
+    "a": [
+     0.8885310682388105,
+     1.1672428477585306
+    ],
+    "w": [
+     0.7180665418956322,
+     0.2044187081308222
+    ]
+   }
+  },
+  {
+   "id": "dev-dim_low-genz_gaussian-d4-0",
+   "family": "genz_gaussian",
+   "dim": 4,
+   "n_samples": 4096,
+   "params": {
+    "a": [
+     2.4454510496393214,
+     1.346288608611325,
+     1.7242778054598793,
+     1.8641326552353943
+    ],
+    "w": [
+     0.3935845747790999,
+     0.7857655244835874,
+     0.6917367012675112,
+     0.4043781387971913
+    ]
+   }
+  },
+  {
+   "id": "dev-dim_low-genz_continuous-d2-0",
+   "family": "genz_continuous",
+   "dim": 2,
+   "n_samples": 4096,
+   "params": {
+    "a": [
+     3.6618600286821543,
+     1.9555077223368322
+    ],
+    "w": [
+     0.10437804940543571,
+     0.15733829849041436
+    ]
+   }
+  },
+  {
+   "id": "dev-dim_low-genz_continuous-d4-0",
+   "family": "genz_continuous",
+   "dim": 4,
+   "n_samples": 4096,
+   "params": {
+    "a": [
+     3.721157443172803,
+     3.804509670589655,
+     2.9153085445453986,
+     4.772163025048906
+    ],
+    "w": [
+     0.02436098944219789,
+     0.11241531548687855,
+     0.2571725081824293,
+     0.535917726221354
+    ]
+   }
+  },
+  {
+   "id": "dev-dim_low-sobol_g-d2-0",
+   "family": "sobol_g",
+   "dim": 2,
+   "n_samples": 4096,
+   "params": {
+    "a": [
+     1.1325926643664588,
+     1.3887425528073067
+    ]
+   }
+  },
+  {
+   "id": "dev-dim_low-sobol_g-d4-0",
+   "family": "sobol_g",
+   "dim": 4,
+   "n_samples": 4096,
+   "params": {
+    "a": [
+     2.7707316973118155,
+     2.2529618417329167,
+     2.5646241179941236,
+     1.5789239775858674
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+**Summary**
+- This scoring suite evaluates Monte Carlo integration methods across seven analytic test function families (monotone smooth, additive oscillatory, coupled oscillatory, peak, continuous, and variable-importance functions) over multiple dimensions, sample budgets, and phase regimes.
+- It aligns with the research plan by measuring error against exact analytic integrals under identical sample budgets and validating outputs with a gate check.
+
+**Core Evaluation Criteria**
+- Benchmark and split: Each regime defines fixed test instances evaluated over 32 independent randomizations, spanning dimensions from 2 to 128, power-of-two budgets (256, 4096, 16384), a separate non-power-of-two budget (3000) to isolate quasi-Monte Carlo balance loss, and a dedicated random-phase oscillatory suite for antithetic failure analysis. The five parameterized families use fresh unseen parameter draws in the final holdout split, while the two parameter-free repository functions repeat under new instance identifiers.
+- Score and direction: For each instance, the scorer computes root mean square error (RMSE, the square root of the average squared error across the 32 randomizations) against the exact analytic integral, divides it by the theoretical plain Monte Carlo RMSE at the same sample budget (so 1.0 matches plain Monte Carlo), and takes the geometric mean across all instances in the regime. Lower scores are better.
+- Failure guards and fairness: A run fails if the result file is missing or malformed, if instance identifiers do not match the reference split exactly (catching missing, duplicate, or wrong-split entries), if any estimate is missing or non-finite, or if any reported evaluation count is outside the range from 1 to the instance budget. All methods face the same instances and budgets, and the gate check confirms that eleven corrupted output cases are rejected while plain Monte Carlo scores near 1.0 and scrambled Sobol quasi-Monte Carlo outperforms it.
+
+**Issues to Check**
+- Trust in reported evaluation counts: The scorer validates budget compliance using the evaluation counts written inside the result file rather than counting integrand calls itself, so budget enforcement relies entirely on the external evaluation runner accurately recording every call.
+- Antithetic baseline omitted from the gate check: The pilot check in the research plan calls for verifying plain Monte Carlo, Sobol quasi-Monte Carlo, and antithetic sampling together, but the current gate check only runs plain Monte Carlo and scrambled Sobol quasi-Monte Carlo.
