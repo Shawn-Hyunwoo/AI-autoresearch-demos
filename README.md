@@ -12,7 +12,7 @@ Each folder on `main` holds an intentionally simple starting baseline. Each comp
 |---|---|---|---|---|---|
 | Track B: Code Optimization | `track-b-spmv/` | [`autoresearch/track-b-spmv`](../../tree/autoresearch/track-b-spmv) | Completed | `462.456 ms` -> `1.531 ms` (`99.669%` faster, ~302x); rival auditor caught an extreme-`alpha` overflow edge case and report narrowed scope honestly | [Compare](../../compare/main...autoresearch/track-b-spmv) |
 | Track A: General (Monte Carlo) | `track-a-general/` | `autoresearch/track-a-general` | Planned | High-dimensional variance reduction vs classical baselines | - |
-| Track A: Quantum (+resources, noise) | `track-a-quantum/` | `autoresearch/track-a-quantum` | Planned | 4 to 6 qubit VQC vs classical kernel/Fourier baselines with `resources.json` and `_noisy` | - |
+| Track A: Quantum (+resources, noise) | `track-a-quantum/` | [`autoresearch/track-a-quantum`](../../tree/autoresearch/track-a-quantum) | Completed | Unseen final holdout (`n=6`, 200 train): classical group-sparse Fourier `D2_A` `0.970` vs prior-free quantum `0.680` to `0.757`; rival audits caught 3 fatal flaws (shot double-counting, invalid bound, pairing prior) and retracted false advantage claims | [Compare](../../compare/main...autoresearch/track-a-quantum) |
 | Track C: Theorem & Refutation | `track-c-theorem/` | `autoresearch/track-c-theorem` | Planned | Non-asymptotic SPD log-det Jensen gap bound + 4-category counterexample hunt | - |
 | Track D: Paper Reproduction | `track-d-repro/` | `autoresearch/track-d-repro` | Planned | Synthetic matrix claims from Hutch++ (`arXiv:2010.09649`) | - |
 
@@ -28,5 +28,6 @@ Each folder on `main` holds an intentionally simple starting baseline. Each comp
 
 ## Links
 
+- Interactive showcase: [shawn-hyunwoo.github.io/AI-autoresearch](https://shawn-hyunwoo.github.io/AI-autoresearch/)
 - Tool repository: [Shawn-Hyunwoo/AI-autoresearch](https://github.com/Shawn-Hyunwoo/AI-autoresearch)
 - License: MIT
