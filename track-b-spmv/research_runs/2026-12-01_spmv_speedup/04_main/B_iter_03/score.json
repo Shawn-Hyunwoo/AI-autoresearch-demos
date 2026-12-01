@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "guard_pass": true,
+  "primary_metric": 1.881190575659275,
+  "best_median": 1.8540844321250916,
+  "delta_pct": -1.4619692104914186,
+  "net_lines": 0,
+  "spread": 0.07521361112594604,
+  "wall_time_sec": 0.27614027727395296,
+  "guard_reason": "",
+  "model_sec": 64.4,
+  "exec_sec": 7.2
+}

@@ -1,0 +1,11 @@
+**D1_C만 파일럿에 채택합니다.** 평가 계약은 B0 대비 `diffuse` 전체의 중앙값과 정확도로 판정합니다. C0 비교는 최적화의 추가 효과를 확인하는 데 쓰고, 호출마다 드는 준비 비용도 전체 시간에 포함해야 합니다. [평가 계약](<repo>/research_runs/2026-12-01_spmv_speedup/00_spec.md:16)
+
+- **D1_A — reject.** 행 단위 분할은 병합 없이 행 내부 합산 순서를 유지하고, SciPy 래퍼는 큰 배열에서 커널 호출 중 GIL을 해제합니다. 병렬화 자체는 개연성이 있지만 `timing_rule: "single"`에서의 자격이 미확정입니다. 커널 단독 시간 비율은 병렬화 효율 지표로 쓸 수 있고, GIL 해제 여부는 소스에서 확인됩니다. 또한 제안대로 출력 버퍼를 재사용하면 이전 값이 누적됩니다. 매 스텝 초기화하고, 스레드 외에는 동일한 단일 스레드 구현과 풀 생성·동기화까지 포함해 비교해야 스레딩의 효과를 판정할 수 있습니다. [SciPy 래퍼](https://github.com/scipy/scipy/blob/v1.17.1/scipy/sparse/sparsetools/sparsetools.cxx#L321-L338) · [CSR 커널](https://github.com/scipy/scipy/blob/v1.17.1/scipy/sparse/sparsetools/csr.h#L1055-L1071)
+- **D1_B — reject.** 열 우선 ELL은 `reduceat`과 다른 접근이고, 유효한 `float64` CSR에서 빈 행과 중복 열을 보존하며 행별 누적 순서를 유지할 수 있습니다. 다만 최대 차수 기준 패딩과 폭마다 반복되는 gather·곱셈·덧셈이 메모리 이동을 늘립니다. 제안된 `np.take(..., out=buf)`도 기본 모드에서는 임시 버퍼를 사용합니다. 변환을 포함한 C0 비교와 탈락 조건은 실행 가능하지만, 이 비용을 상쇄할 근거가 약합니다. [입력 생성기](<repo>/src/spmv.py:50) · [NumPy `take` 문서](https://numpy.org/doc/stable/reference/generated/numpy.take.html#numpy.take)
+- **D1_C — accept.** 네이티브 CSR 곱과 NumPy 제자리 갱신으로 B0의 파이썬 루프를 없애는 비용이 낮습니다. 비스케일 C0 및 Known Approach의 버퍼 재사용과 겹치므로 기본 구현으로 채택합니다. `alpha` 선스케일 방식과 전체 시간·오차를 비교하면 추가 벡터 순회를 감수할 가치가 있는지 판정할 수 있습니다. SciPy 커널은 기존 출력값에서 누적을 시작하므로 선스케일 방식은 상수항의 덧셈 순서도 바꿉니다. D1_C는 매 스텝 출력 버퍼를 초기화하지만, C++ 빌드의 곱셈·덧셈 결합 여부에 따라 비트 일치는 달라질 수 있습니다. 최종 판정은 B0 대비 계약 오차와 유한값 검사, 기존 테스트 결과로 내립니다. [B0 구현](<repo>/src/spmv.py:16) · [CSR 커널](https://github.com/scipy/scipy/blob/v1.17.1/scipy/sparse/sparsetools/csr.h#L1055-L1071)
+
+제공된 지난 실행의 탈락 사례는 없습니다. 이번 판정은 정적 검토이며 실제 시간과 오차는 미측정입니다.
+
+```json
+{"verdicts":[{"id":"D1_A","verdict":"reject","reason":"GIL 해제는 소스에서 확인되지만 멀티스레드 자격이 미확정이고, 재사용 출력 버퍼 초기화와 동일한 단일 스레드 대조군이 빠졌다."},{"id":"D1_B","verdict":"reject","reason":"변환·패딩·반복 벡터 연산에 기본 np.take의 임시 버퍼 비용까지 더해지며, 이를 상쇄할 근거가 약하다."},{"id":"D1_C","verdict":"accept","reason":"B0 대비 가속 근거가 명확한 비스케일 CSR 기본 구현이다. 선스케일 방식과 전체 시간 및 계약 오차를 비교할 수 있다."}]}
+```

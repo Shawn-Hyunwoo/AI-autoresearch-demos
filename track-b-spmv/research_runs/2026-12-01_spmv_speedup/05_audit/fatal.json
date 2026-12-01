@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "who": "auditor_02 (codex/sol)",
+      "text": "src/spmv.py:49–68의 `(1 - alpha) / alpha`는 유효한 극소 양의 감쇠율에서 오버플로한다. 항등행렬과 x0=[1]에서 기준식(evaluation/prepare.py:50–61)은 유한값을 유지하므로 최종 구현의 전체 입력 정확도 보장이 성립하지 않는다.",
+      "verdict": "인정",
+      "note": "src/spmv.py:56의 (1-alpha)/alpha 때문에 abs(x0)*(1-alpha)/alpha > 1.8e308인 입력(예: alpha=5e-324, x0=[1])에서 inf/NaN이 나와, 결론을 '측정 입력에서 99.669% 단축과 정확도 통과, 극소 alpha 또는 큰 x0에서는 정확도 미보장'으로 한정했다"
+    }
+  ],
+  "unformatted": []
+}

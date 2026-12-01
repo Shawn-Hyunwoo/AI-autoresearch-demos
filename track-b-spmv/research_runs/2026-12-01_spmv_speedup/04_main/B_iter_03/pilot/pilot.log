@@ -1,0 +1,9 @@
+n=64 a=0.85 s=10: err_current=6.94e-18 err_d1c=0.00e+00
+n=1000 a=0.5 s=25: err_current=6.51e-19 err_d1c=0.00e+00
+n=500 a=0.1 s=50: err_current=1.30e-18 err_d1c=0.00e+00
+n=400 a=0.99 s=30: err_current=8.67e-18 err_d1c=0.00e+00
+n=200 a=1.0 s=10: err_current=0.00e+00 err_d1c=0.00e+00
+n=200 a=0.0 s=10: err_current=0.00e+00 err_d1c=0.00e+00
+cur_1thread median 2.530 ms
+d1c_1thread median 2.412 ms
+cur_parallel median 1.632 ms

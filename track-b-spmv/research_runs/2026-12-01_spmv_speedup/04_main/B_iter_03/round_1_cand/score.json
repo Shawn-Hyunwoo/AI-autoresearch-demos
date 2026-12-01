@@ -1,0 +1,14 @@
+{
+  "guard_pass": true,
+  "guard_reason": "all outputs within 1e-12 of B0, finite, float64; tests pass; inputs unchanged",
+  "primary_metric": 1.812182366847992,
+  "direction": "lower_is_better",
+  "wall_time_sec": 0.27614027727395296,
+  "secondary_metrics": {
+    "max_abs_err": 0.0,
+    "min_ms": 1.707959920167923,
+    "max_ms": 2.132653258740902,
+    "n_speed_inputs": 25,
+    "peak_traced_mb": 0.6118316650390625
+  }
+}

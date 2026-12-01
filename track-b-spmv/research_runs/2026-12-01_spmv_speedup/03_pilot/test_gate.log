@@ -1,0 +1,15 @@
+[prepare.py rc=0]
+prepared 9 guard cases, 25 speed inputs
+
+[test_gate.py rc=0]
+(a) exact B0 outputs: True all outputs within 1e-12 of B0, finite, float64; tests pass; inputs unchanged
+(b) speed_perturb_1e-9: guard_pass=False (max_abs_err 1.000e-09 > 1e-12)
+(b) guard_nan: guard_pass=False (n64_d8_a085_s10_diffuse: NaN/Inf in output)
+(b) float32_output: guard_pass=False (seed1000: dtype float32 shape (20000,), expected float64 (20000,))
+(b) missing_guard_case: guard_pass=False (missing output n64_d8_a085_s10_diffuse)
+(b) missing_timing: guard_pass=False (timed 24 of 25 speed inputs)
+(b) tests_failed: guard_pass=False (tests/test_spmv.py exit code 1)
+(b) inputs_mutated: guard_pass=False (all_ndarray=True inputs_unchanged=False)
+(b) not_ndarray: guard_pass=False (all_ndarray=False inputs_unchanged=True)
+(c) BASE_1 scipy csr_matrix: guard_pass=True median_ms=3.3378582447767258 max_abs_err=0.0
+ALL GATE CHECKS PASSED

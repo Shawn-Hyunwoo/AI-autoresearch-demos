@@ -1,0 +1,10 @@
+n=64 a=0.85 s=10: err_new=0.0e+00 err_old=6.9e-18
+n=1000 a=0.5 s=25: err_new=0.0e+00 err_old=6.5e-19
+n=500 a=0.1 s=50: err_new=0.0e+00 err_old=1.3e-18
+n=400 a=0.99 s=30: err_new=0.0e+00 err_old=8.7e-18
+n=200 a=1.0 s=10: err_new=0.0e+00 err_old=0.0e+00
+n=200 a=0.0 s=10: err_new=0.0e+00 err_old=0.0e+00
+n=200 a=0.85 s=0: err_new=0.0e+00 err_old=0.0e+00
+n=20000 err_new 0.0
+old median 1.876 ms
+new median 1.808 ms

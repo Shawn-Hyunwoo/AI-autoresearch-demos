@@ -1,0 +1,237 @@
+{
+  "run_id": "2026-12-01_spmv_speedup",
+  "status": "PUSHING",
+  "phase": "final",
+  "done": [
+    "workspace",
+    "recon",
+    "ideation",
+    "pilot",
+    "gate_pilot",
+    "track_B",
+    "confirm_B",
+    "audit"
+  ],
+  "calls": {
+    "sonnet": 1,
+    "claude": 9,
+    "neon": 6,
+    "agy": 6,
+    "opus": 8,
+    "sol": 2,
+    "codex": 2
+  },
+  "exhausted": [],
+  "slots": {},
+  "locks": {
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/metrics.py": "6ac608b48257e5bc884b9a08f8107bf35ed59f5f1e4a3cf91bab5f65e89ac137",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/run_bench.sh": "3953cd9bf63e23b8369a16696338f0d4d10189e4a049eccd125df3bb4a5d75c4",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/test_gate.py": "fba80b51414bf36eafa46d44009764764d0a4b87e035c706b56212b9f79113bb",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/prepare.py": "87cc0ba1faa60b08a3443d542658dcefe64907b87f52389edcbcc13b44af07f5",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/manifest.json": "1d5882e25eba4c54f6d99931d0d5d7589eb2d7fdbce46818eae4988d0703b703",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/warmup.npz": "43ced7bbb2742957038ab286f1ac7c50382b5caa6051aaffe75772a975f548f3",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1018.npz": "e5776037aa26d3eaee392dfc23f8c107ad0c122e6b5a54bcedb66955e3dcad75",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1012.npz": "31e784f734889b37ad0f5e655295a68812e0f0962973f1e473f866965de02eff",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1000.npz": "a0587583a6378c47cb3bd53180d58e3edb7797a4ba8ba3b9dcbf79aacedab366",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1002.npz": "999b35c315f428ab8de70e7e4aa17c971f0f9fafe579753306d36f91866c6f4c",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1009.npz": "13be0dddba08a645ed81ca042dcf97302945df866a5d942512d6beb2015c66fb",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1007.npz": "e98c7bd4bae8db35af52a928e888789b7ab6e0a48f3f9af3858d71fb8df5682c",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1004.npz": "4f6399a572d720b401c64b1370cb7e96b0e9b138ca995bbf715e8ad39696af69",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1019.npz": "62faae8508c48c4a80a56adf558ccd5b7c0ff9fc07ca6fe33a4a7b8b8b236639",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1017.npz": "1dcc5eb51387336c5c3542c59a1a4d7956f2618d4e2b76194406dc660450fd92",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1001.npz": "4e036ef77de67279f0c76d9a43f81fc10619d93f6266b58fbbcaa169347a42a5",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1020.npz": "2f6533a3140ba3fbcfc2086cb3af15611111107487339b2e37769656b81c4304",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1006.npz": "6c2089eb06b0a1291d8459e20f2ffa193f3f5cf3870c60d2cdaeda7cb783b165",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1008.npz": "838d8e90a25d1c83b8aa0ed3a1acb71d1875583bb2c4381575a1fcf0daa39459",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1024.npz": "95c03d756a4a595164b97efbf91dea9c6e52566c4dba0992ebdee8836ac6d81e",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1010.npz": "f5089154c0f617f1e6679f436f56e7d39083e3a255110689a3150092785344be",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1023.npz": "c7ecf0e46fdcccac5fd8df78b50a1578d5ef6f6f879352225cde11ae877d05ae",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1003.npz": "43b9f8fc1a880169ea59aaa1797ab432fc4884d6b73879e1ef8cd631bc28ac29",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1011.npz": "e49c78f56b6bb0aba83ca91ba7f809f4d443d9edb3bad86e906db40ca4d92189",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1013.npz": "52f6ca7b8c22421786afb21329fa113a624f90c94bef76de916474223fd19bc7",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1021.npz": "b26a08c3c7051000fcaf5cf0813df6efd9b5cc3fefe29503fa68b3764b6e4234",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1015.npz": "0c9b511a138b7f3f1df290f53a78d88f14fd5c84a706f53f974ea0170fc0c855",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1005.npz": "68abaef3e661b34758e5c592d7436de1eb94f0c301822cb7e35d40dd18d53f2d",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1016.npz": "826a6940f23424dcca60a8a589037635c534e12a63193d51062909b510c45d70",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1022.npz": "a6a8e653b13f0a1a6fccdafc347821cd605a813d13f012c72ed524ad7171b6ac",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/speed/seed1014.npz": "a8c023fc84e27f75906aabed2073f3e30c405082820654d5323ace918540a050",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/n400_d1_a099_s30.npz": "62ebc2b6d90e8a6c1c0206513998d67581a0d60dd8bb78e89000f8ef2ba84691",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/n200_d6_alpha0.npz": "7dc82f03fa04037c7443e4fb367a4023d244d37d8fe0520de71cc60ea00b2f3f",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/n200_d6_alpha1.npz": "64560bb9f974f8cfdbcb30108d810cf09d544c5bd9245c93a0fc5587b16e38fc",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/n1000_d12_a05_s25.npz": "d29566adcd7d0ac209e902bdd92cb3bc244ca86a09414037dce5944ad0966744",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/n64_d8_a085_s10.npz": "59d0577cbc35bc82190538640f432564acde61cc865b6b9d8b2224ff0a2f4f2e",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/n300_d12_a085_s10.npz": "30b4346897fac8e9b24239b77d1d65cc84289478fa436d8400ecc19f6336edfe",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/n200_d6_steps0.npz": "74e178a2a1c2e9ea75ae218c2349a5df650cdb6a3c24b11a2d7d7ca9dd27e583",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/hand_empty_dup_int32.npz": "662ff83523b80b4c62ed3073dd5b43aa4633ba621615ecf78ec6a772d9fae259",
+    "repo/research_runs/2026-12-01_spmv_speedup/evaluation/inputs/main/guard/n500_d4_a01_s50.npz": "d7e406690471c974d08a985350bfb534259217df1010c3090c498547cd5defd9",
+    "hidden/main/manifest.json": "1d5882e25eba4c54f6d99931d0d5d7589eb2d7fdbce46818eae4988d0703b703",
+    "hidden/main/speed/seed1013.npy": "8988cd8769f02321459402f6188474d69f900dfc543c538e45f38f1b5a33bfc9",
+    "hidden/main/speed/seed1005.npy": "c8668293c0de584be6ed046781b7dd07f7f244c1b48f93ed4cb5464d57becb73",
+    "hidden/main/speed/seed1000.npy": "ba2dfac2a295cc6405de885229efd83854d441c20fc987c268f3e7fd540bfb8e",
+    "hidden/main/speed/seed1007.npy": "29722c2580718521b8a191ef9413b3841c65d8fc59c1c1b8e0006c54e26b5e0d",
+    "hidden/main/speed/seed1009.npy": "fb65d76d2a05bd20b45fdaa5603d47d1f38bcc65fc48632155a7e976f5362d44",
+    "hidden/main/speed/seed1004.npy": "c0262530fba4fae3c7afa19fa4a58ff4f4985eeb1218cb700330ac8fc616a647",
+    "hidden/main/speed/seed1006.npy": "fc2c59b1d2f4e8f361b98dc337e18ac3d15472faf4fc80f077e7336ffd6d8a92",
+    "hidden/main/speed/seed1020.npy": "305f76dbb9f858b37ea6c4050b8b8ba85674c4c835ce112a74e30ba4d6c75480",
+    "hidden/main/speed/seed1010.npy": "5372743a3967b7f3d70acdd4c37071bdb33190c34c952d6468266495aad574ef",
+    "hidden/main/speed/seed1022.npy": "b141003e8f5d22e917f0304ef77fa35997f26826441d0b7693f3e7d5d2c266ba",
+    "hidden/main/speed/seed1002.npy": "79b713a1b42ca9e4715b4e09b3e963ce163573844adb2392fe19dde5cbcf4a2a",
+    "hidden/main/speed/seed1003.npy": "794947465be59da5865e8db6acf46ded7a3c1f0d7e21e2db4f43a189afc54694",
+    "hidden/main/speed/seed1024.npy": "4f3e2596d26ab1ebe0ff9f3b7510a23ee2913d6c276590745805b373d79ec6c1",
+    "hidden/main/speed/seed1018.npy": "eacd7b2deee33a0f5b4fc0017d70a32610f6e835f9ad50276f37e6224c6e1409",
+    "hidden/main/speed/seed1015.npy": "a8a1e927f31dc7514846b360990e423c0c0e27a2cf7050daf2c744ba8f0b42f1",
+    "hidden/main/speed/seed1008.npy": "966d27d98447ecb44920e183e17fa3cb29a389cc79d109a710e0a59f3c242abe",
+    "hidden/main/speed/seed1011.npy": "f8cb0cfb010833fdbbc58d80abd01fc737570ea116b045a4dbbcb97c1cc87ec2",
+    "hidden/main/speed/seed1014.npy": "c0f83d8a0c2990b364ce809e1a4f59d4d3f552158b24c2954c41a023a9a8c100",
+    "hidden/main/speed/seed1019.npy": "85e11a4c363e97b46b10879e6051287ce8c0e5c34f436ca75a7cd1d293436cd0",
+    "hidden/main/speed/seed1012.npy": "d2b651a783d6f9ccf88ce65a7fa67e33115d739f7d04ec36f5ad6732d649c2ee",
+    "hidden/main/speed/seed1023.npy": "528a8d0c59b4f6fa9cdd0c42559b2af7809ab37e7cc9eefd6dc1934e115a891b",
+    "hidden/main/speed/seed1016.npy": "30968613a79fc74b330f6c1e6c9df048555fbb2200028071e6bff4cc234c9b21",
+    "hidden/main/speed/seed1001.npy": "e05f70fc53739f0b20f699203191e47d2b47d9c47412dc92814c0774caabb292",
+    "hidden/main/speed/seed1021.npy": "0ddd5d5ac618a6aa4869151252f6f70fd918b655aadcf17b2d89baf5ca31e6de",
+    "hidden/main/speed/seed1017.npy": "e18c250258cc52cf5d6aba7a36bcd13b6882fd464f12cbe882e5f2256abfcc93",
+    "hidden/main/guard/n300_d12_a085_s10_diffuse.npy": "bf230f3c3496d66950cdc18211acb90dd36fb4ffdebc2ffe0c861200381a66a0",
+    "hidden/main/guard/n200_d6_alpha0_diffuse.npy": "1ca3b2623611be3d768c3bb9a066fa9a071016cd64afb2f34a7595276651c282",
+    "hidden/main/guard/n300_d12_a085_s10_spmv.npy": "7336950b94104fa8739d4cb038d49672e13c0107abed0ceee90d526005464ca1",
+    "hidden/main/guard/n400_d1_a099_s30_spmv.npy": "a21dba3e6ebc07c7810e43b26f078874572d0c027988f77c9b2f283d4790f02c",
+    "hidden/main/guard/hand_empty_dup_int32_spmv.npy": "6b2740a1ea72326f761ae397afbab996afc751c3c0b32b79c85d7b506de2b2bc",
+    "hidden/main/guard/n1000_d12_a05_s25_diffuse.npy": "458f817669afe7f9a042bcf767395293391b883f2c807af4748127292bfa59a0",
+    "hidden/main/guard/n64_d8_a085_s10_spmv.npy": "032fba28bb332a782a25794c3ccd9a934b95b639b45c6b7b3aff8a2bbf4c4bbc",
+    "hidden/main/guard/n400_d1_a099_s30_diffuse.npy": "f9bc0156ecec1a506533f242a11cb51bf04fc8955fef6eaf14f89c10473d691a",
+    "hidden/main/guard/n200_d6_alpha1_spmv.npy": "337900858cd74b07b9f18813623073a97000972a882ed03c459a2931a34b6187",
+    "hidden/main/guard/n200_d6_steps0_spmv.npy": "3fc179ddf8ba361f8aa2e612db9060b7af66918455161eed5a32e1cb3b746e7a",
+    "hidden/main/guard/n1000_d12_a05_s25_spmv.npy": "13f33e7c96b86c89a8610c86accb98479cab96692b00b8dd5ab7c85652e428dc",
+    "hidden/main/guard/hand_empty_dup_int32_diffuse.npy": "783ec3a7683d4cba43a5e689789357c1c16be1397321c8f5921153ecdb3726e3",
+    "hidden/main/guard/n200_d6_alpha1_diffuse.npy": "ab60de470d008f0c096c3dfef6aac19a0d52c49622a0da521424de0b4aac0d6b",
+    "hidden/main/guard/n500_d4_a01_s50_diffuse.npy": "34050144a07bb70bfb449c2a7ff06791162d645908bb538e6acb44cf23e7ee42",
+    "hidden/main/guard/n200_d6_steps0_diffuse.npy": "7b4f91b054ccaae77ad53281d3da06856f8a634d655c9506afcd6a4c9733499b",
+    "hidden/main/guard/n200_d6_alpha0_spmv.npy": "0c481da6eeb9ee753a2c349e5390b4cfeef906f6ef9df2e4c5a75a47247d057d",
+    "hidden/main/guard/n64_d8_a085_s10_diffuse.npy": "936de1a652d43e235f74ed4fe1d3ccc3b3d23425e5d93c43260f34af2717e2d7",
+    "hidden/main/guard/n500_d4_a01_s50_spmv.npy": "0c3be4b51a68424f027be4ed8611c4f3e6f5c1f8edb316eef760ebebfa5c1d25"
+  },
+  "base_commit": "cfa16a408c522328de2b38baedab3aa9b32a1cab",
+  "best_commit": "3b6ff550946e625b0d9709a86c527d7792f7909c",
+  "phase_sec": {
+    "workspace": 4.925217866897583,
+    "recon": 120.6534423828125,
+    "ideation": 310.8062722682953,
+    "pilot": 279.08689069747925,
+    "gate_pilot": 47.527759075164795,
+    "track_B": 391.02017402648926,
+    "confirm_B": 118.86413478851318,
+    "audit": 600.6073176860809
+  },
+  "ideation": {
+    "round": 1,
+    "threads": [
+      {
+        "n": 1,
+        "critic": 0,
+        "open": false,
+        "verdicts": {
+          "D1_A": {
+            "id": "D1_A",
+            "verdict": "reject",
+            "reason": "GIL 해제는 소스에서 확인되지만 멀티스레드 자격이 미확정이고, 재사용 출력 버퍼 초기화와 동일한 단일 스레드 대조군이 빠졌다.",
+            "round": 1
+          },
+          "D1_B": {
+            "id": "D1_B",
+            "verdict": "reject",
+            "reason": "변환·패딩·반복 벡터 연산에 기본 np.take의 임시 버퍼 비용까지 더해지며, 이를 상쇄할 근거가 약하다.",
+            "round": 1
+          },
+          "D1_C": {
+            "id": "D1_C",
+            "verdict": "accept",
+            "reason": "B0 대비 가속 근거가 명확한 비스케일 CSR 기본 구현이다. 선스케일 방식과 전체 시간 및 계약 오차를 비교할 수 있다.",
+            "round": 1
+          }
+        },
+        "dsess": {
+          "history": "<repo>/research_runs/2026-12-01_spmv_speedup/02_ideation/t01_diverger.history.md",
+          "provider": "claude",
+          "model": "opus",
+          "id": "a0bec3f0-9ca3-4486-b7d9-238c14f68dbd"
+        },
+        "csess": {
+          "history": "<repo>/research_runs/2026-12-01_spmv_speedup/02_ideation/t01_critic.history.md",
+          "provider": "codex",
+          "model": "sol",
+          "id": "01a23023-c778-72e0-b2b1-8dbed1ff0eb4"
+        }
+      },
+      {
+        "n": 2,
+        "critic": 1,
+        "open": false,
+        "verdicts": {
+          "D2_A": {
+            "id": "D2_A",
+            "verdict": "accept",
+            "reason": "alpha*data 복사 제거로 얻는 이득은 작지만 잴 수 있고 정확도 위험도 낮다. 지수형 게이지 대신 매 스텝 y=((1-a)/a)x0 초기화, csr_matvec, y*=a로 하는 단순 변형을 파일럿 대조군에 추가해야 한다.",
+            "round": 1
+          },
+          "D2_B": {
+            "id": "D2_B",
+            "verdict": "accept",
+            "reason": "행 분할이라 정확도와 결정성은 안전하고 큰 추가 이득 가능성이 있다. GIL 해제(미확인), timing_rule 정의, 스텝당 Barrier 비용은 파일럿 초반 kill_if로 확인하고 D2_A 뒤에 시도한다.",
+            "round": 1
+          },
+          "D2_C": {
+            "id": "D2_C",
+            "verdict": "reject",
+            "reason": "n=20000에서 x(160KB)는 이미 L2 캐시에 들어가 블로킹 이득이 거의 없고, 호출마다 드는 O(nnz) 스트립 분할 비용과 스트립별 추가 패스가 10스텝 안에서 상각되지 않는다.",
+            "round": 1
+          }
+        },
+        "dsess": {
+          "history": "<repo>/research_runs/2026-12-01_spmv_speedup/02_ideation/t02_diverger.history.md",
+          "provider": "agy",
+          "model": "neon",
+          "id": "d31dfe9f-0d76-48a2-b04e-70ee4e1674b5"
+        },
+        "csess": {
+          "history": "<repo>/research_runs/2026-12-01_spmv_speedup/02_ideation/t02_critic.history.md",
+          "provider": "claude",
+          "model": "opus",
+          "id": "d7908f3a-895e-432c-b16c-c6c5d708e57b"
+        }
+      }
+    ]
+  },
+  "wait_sec": 125.15772128105164,
+  "track_B": {
+    "iter": 4,
+    "stale": 0,
+    "best_metric": 1.4902623370289803,
+    "advice": "없음",
+    "start_commit": "baca61ceae4f879c6892c48236aa4b9f6a3fbee5",
+    "timing": [
+      {
+        "iter": 1,
+        "model_sec": 64.6,
+        "exec_sec": 60.1,
+        "status": "keep"
+      },
+      {
+        "iter": 2,
+        "model_sec": 90.1,
+        "exec_sec": 7.3,
+        "status": "keep"
+      },
+      {
+        "iter": 3,
+        "model_sec": 64.4,
+        "exec_sec": 7.2,
+        "status": "discard"
+      },
+      {
+        "iter": 4,
+        "model_sec": 71.5,
+        "exec_sec": 6.9,
+        "status": "keep"
+      }
+    ]
+  }
+}

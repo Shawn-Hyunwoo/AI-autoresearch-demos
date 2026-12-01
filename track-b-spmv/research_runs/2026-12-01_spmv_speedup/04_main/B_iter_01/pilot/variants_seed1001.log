@@ -1,0 +1,4 @@
+known2 median_ms=2.6174 maxdiff_vs_d1c=3.39e-20
+simple median_ms=2.5021 maxdiff_vs_d1c=3.39e-20
+gauge median_ms=2.4865 maxdiff_vs_d1c=3.39e-20
+d1c median_ms=2.5413 maxdiff_vs_d1c=0.00e+00

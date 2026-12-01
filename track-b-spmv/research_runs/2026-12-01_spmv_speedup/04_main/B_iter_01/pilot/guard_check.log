@@ -1,0 +1,9 @@
+hand_empty_dup_int32.npz diffuse_err=2.78e-17 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64
+n1000_d12_a05_s25.npz diffuse_err=6.51e-19 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64
+n200_d6_alpha0.npz diffuse_err=0.00e+00 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64
+n200_d6_alpha1.npz diffuse_err=0.00e+00 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64
+n200_d6_steps0.npz diffuse_err=0.00e+00 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64
+n300_d12_a085_s10.npz diffuse_err=1.30e-18 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64
+n400_d1_a099_s30.npz diffuse_err=8.67e-18 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64
+n500_d4_a01_s50.npz diffuse_err=1.30e-18 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64
+n64_d8_a085_s10.npz diffuse_err=6.94e-18 spmv_err=0.00e+00 finite=True inputs_unchanged=True dtype=float64

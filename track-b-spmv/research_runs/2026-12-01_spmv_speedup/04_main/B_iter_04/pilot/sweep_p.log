@@ -1,0 +1,7 @@
+n 20000 nnz 239955 steps 10
+1 median ms 2.543
+2 median ms 1.678
+4 median ms 1.618
+6 median ms 2.062
+8 median ms 2.907
+12 median ms 4.063
