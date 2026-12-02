@@ -1,0 +1,1 @@
+reduced: trials=2 (paper 200), d=5000 unchanged; run_timeout 5 min

@@ -1,0 +1,99 @@
+{
+  "status": "ok",
+  "cases": {
+    "C1": {
+      "guard_pass": true,
+      "primary_metric": 0.6325324310642669,
+      "spread": 1.4802973661668753e-16,
+      "n_seeds": 3,
+      "wall_time_sec": 208.70000412811837,
+      "guard_reason": "",
+      "trend_ok": true,
+      "scale_ok": true,
+      "paper_value": "c=2: 0.63, c=0.5: 0.02"
+    },
+    "C2": {
+      "guard_pass": true,
+      "primary_metric": 4.670916546613846e-06,
+      "spread": 6.309428596487512e-07,
+      "n_seeds": 3,
+      "wall_time_sec": 208.70000412811837,
+      "guard_reason": "",
+      "trend_ok": true,
+      "scale_ok": true,
+      "paper_value": "m=1000: H 2e-2, NA 1.35e-5, H++ 4e-6"
+    },
+    "C3": {
+      "guard_pass": true,
+      "primary_metric": 5.026335081685551e-05,
+      "spread": 5.621840257093646e-06,
+      "n_seeds": 3,
+      "wall_time_sec": 208.70000412811837,
+      "guard_reason": "",
+      "trend_ok": false,
+      "scale_ok": true,
+      "paper_value": "m=1000: H 1.2e-2, NA 1.2e-4, H++ 4.5e-5"
+    },
+    "C4": {
+      "guard_pass": true,
+      "primary_metric": 0.00029079142878559073,
+      "spread": 1.8855538184396863e-05,
+      "n_seeds": 3,
+      "wall_time_sec": 208.70000412811837,
+      "guard_reason": "",
+      "trend_ok": false,
+      "scale_ok": true,
+      "paper_value": "m=1000: H 4e-3, NA 7e-4, H++ 3e-4"
+    },
+    "C5": {
+      "guard_pass": true,
+      "primary_metric": 0.814566424859059,
+      "spread": 0.1255212041216944,
+      "n_seeds": 3,
+      "wall_time_sec": 208.70000412811837,
+      "guard_reason": "",
+      "trend_ok": false,
+      "scale_ok": true,
+      "paper_value": "m=1000: H 4.75e-4, NA 7.75e-4, H++ 3.75e-4"
+    },
+    "C6": {
+      "guard_pass": true,
+      "primary_metric": -1.0395392756685853,
+      "spread": 0.05321569027866714,
+      "n_seeds": 3,
+      "wall_time_sec": 208.70000412811837,
+      "guard_reason": "",
+      "trend_ok": true,
+      "scale_ok": true,
+      "paper_value": "Hutch++ 기울기 c=2,1.5,1,0.5: -1.9,-1.4,-1.0,-0.7; Hutchinson 약 -0.475"
+    },
+    "C7": {
+      "guard_pass": true,
+      "primary_metric": 2.1677584651310724,
+      "spread": 0.07379746032858782,
+      "n_seeds": 3,
+      "wall_time_sec": 208.70000412811837,
+      "guard_reason": "",
+      "trend_ok": false,
+      "scale_ok": true,
+      "paper_value": "NA/Hutch++ 비 약 1.5~3배"
+    },
+    "C8": {
+      "guard_pass": true,
+      "primary_metric": 4505.608770996074,
+      "spread": 355.9131184184827,
+      "n_seeds": 3,
+      "wall_time_sec": 208.70000412811837,
+      "guard_reason": "",
+      "trend_ok": true,
+      "scale_ok": true,
+      "paper_value": "m=1000 Hutchinson/Hutch++ 비 c=2,1.5,1,0.5: 5e3,2.5e2,13,1.3"
+    }
+  },
+  "guard_pass": true,
+  "guard_reason": "",
+  "seed_parallel": 2,
+  "seeds_rerun_alone": [],
+  "model_sec": 120.3,
+  "exec_sec": 403.3
+}

@@ -1,0 +1,13 @@
+trial 0/10 1.2s
+c=2.0 hutchinson: median m=12 1.266e-01, m=1008 1.773e-02
+c=1.5 hutchinson: median m=12 1.157e-01, m=1008 1.319e-02
+c=1.0 hutchinson: median m=12 4.146e-02, m=1008 5.890e-03
+c=0.5 hutchinson: median m=12 5.571e-03, m=1008 8.673e-04
+c=2.0 hutchpp: median m=12 2.698e-02, m=1008 5.044e-06
+c=1.5 hutchpp: median m=12 4.140e-02, m=1008 4.572e-05
+c=1.0 hutchpp: median m=12 3.113e-02, m=1008 2.076e-04
+c=0.5 hutchpp: median m=12 7.225e-03, m=1008 2.332e-04
+c=2.0 nahutchpp: median m=12 1.041e-01, m=1008 1.271e-05
+c=1.5 nahutchpp: median m=12 1.123e-01, m=1008 8.087e-05
+c=1.0 nahutchpp: median m=12 4.109e-02, m=1008 5.030e-04
+c=0.5 nahutchpp: median m=12 1.341e-02, m=1008 9.071e-04

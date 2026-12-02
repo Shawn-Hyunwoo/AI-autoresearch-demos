@@ -1,0 +1,25 @@
+{
+  "status": "ok",
+  "cases": {
+    "C5": {
+      "guard_pass": true,
+      "primary_metric": 0.7669198766314099,
+      "spread": 0.03375274754748884,
+      "n_seeds": 3,
+      "wall_time_sec": 211.0393547868977,
+      "guard_reason": "",
+      "trend_ok": false,
+      "scale_ok": true,
+      "paper_value": "m=1000: H 4.75e-4, NA 7.75e-4, H++ 3.75e-4"
+    }
+  },
+  "guard_pass": true,
+  "guard_reason": "",
+  "seed_parallel": 2,
+  "seeds_rerun_alone": [
+    1,
+    2
+  ],
+  "model_sec": 82.7,
+  "exec_sec": 934.5
+}

@@ -1,0 +1,47 @@
+{
+  "status": "ok",
+  "wall_time_sec": 206.20545285847038,
+  "cases": {
+    "C3": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 5.9256992697046204e-05,
+      "paper_value": "m=1000: H 1.2e-2, NA 1.2e-4, H++ 4.5e-5",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=200 m=12..1008",
+      "wall_time_sec": 206.20545285847038
+    },
+    "C4": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 0.0003004948050556273,
+      "paper_value": "m=1000: H 4e-3, NA 7e-4, H++ 3e-4",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=200 m=12..1008",
+      "wall_time_sec": 206.20545285847038
+    },
+    "C5": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 0.7992060754260086,
+      "paper_value": "m=1000: H 4.75e-4, NA 7.75e-4, H++ 3.75e-4",
+      "trend_ok": false,
+      "scale_ok": true,
+      "note": "d=5000 trials=200 m=12..1008 H++/H at m_max",
+      "wall_time_sec": 206.20545285847038
+    },
+    "C7": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 2.2149142169058886,
+      "paper_value": "NA/Hutch++ 비 약 1.5~3배",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=200 m=12..1008 NA/H++ 기하평균",
+      "wall_time_sec": 206.20545285847038
+    }
+  },
+  "repaired": false
+}

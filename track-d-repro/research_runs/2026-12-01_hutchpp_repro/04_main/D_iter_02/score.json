@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "cases": {
+    "C3": {
+      "guard_pass": true,
+      "primary_metric": 5.564871664931481e-05,
+      "spread": 1.86158826831588e-06,
+      "n_seeds": 3,
+      "wall_time_sec": 208.71755655420324,
+      "guard_reason": "",
+      "trend_ok": true,
+      "scale_ok": true,
+      "paper_value": "m=1000: H 1.2e-2, NA 1.2e-4, H++ 4.5e-5"
+    },
+    "C4": {
+      "guard_pass": true,
+      "primary_metric": 0.0002924062778737673,
+      "spread": 1.0312304202477768e-05,
+      "n_seeds": 3,
+      "wall_time_sec": 208.71755655420324,
+      "guard_reason": "",
+      "trend_ok": true,
+      "scale_ok": true,
+      "paper_value": "m=1000: H 4e-3, NA 7e-4, H++ 3e-4"
+    },
+    "C5": {
+      "guard_pass": true,
+      "primary_metric": 0.7669198766314099,
+      "spread": 0.03375274754748884,
+      "n_seeds": 3,
+      "wall_time_sec": 208.71755655420324,
+      "guard_reason": "",
+      "trend_ok": false,
+      "scale_ok": true,
+      "paper_value": "m=1000: H 4.75e-4, NA 7.75e-4, H++ 3.75e-4"
+    },
+    "C7": {
+      "guard_pass": true,
+      "primary_metric": 2.2414783011688426,
+      "spread": 0.05625902841023784,
+      "n_seeds": 3,
+      "wall_time_sec": 208.71755655420324,
+      "guard_reason": "",
+      "trend_ok": true,
+      "scale_ok": true,
+      "paper_value": "NA/Hutch++ 비 약 1.5~3배"
+    }
+  },
+  "guard_pass": true,
+  "guard_reason": "",
+  "seed_parallel": 2,
+  "seeds_rerun_alone": [
+    1,
+    2
+  ],
+  "model_sec": 152.2,
+  "exec_sec": 928.7
+}

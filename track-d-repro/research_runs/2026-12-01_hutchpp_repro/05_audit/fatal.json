@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "who": "auditor_02 (codex/sol)",
+      "text": "C4: research_runs/2026-12-01_hutchpp_repro/evaluation/metrics.py:50-53은 끝점만 검사하며, research_runs/2026-12-01_hutchpp_repro/04_main/D_iter_02/seed_1/result/C4/result.json의 median에서 m=24의 NA-Hutch++ 오차가 Hutchinson보다 커 선별 경향에 반한다.",
+      "verdict": "인정",
+      "note": "C4는 양 끝점 조건만 재현됨. D_iter_02/seed_{0,1,2}/result/C4/result.json에서 m=24 NA-Hutch++ 0.03124/0.03201/0.03011 > Hutchinson 0.02909/0.02809/0.02747이고 m=48부터 순서 성립하므로, 교차점은 논문 판독 m≈15~20이 아닌 24~48로 결론에 반영"
+    },
+    {
+      "who": "auditor_02 (codex/sol)",
+      "text": "C8: research_runs/2026-12-01_hutchpp_repro/evaluation/metrics.py:63-66은 최대 질의 예산만 검사하며, research_runs/2026-12-01_hutchpp_repro/04_main/D_iter_01/seed_2/result/C8/result.json의 median에서 m=48의 Hutchinson 오차가 c=1.5에서 c=2로 갈 때 감소해 선별 단조성에 반한다.",
+      "verdict": "인정",
+      "note": "C8은 최대 m에서만 재현됨. 채점된 D_iter_01/seed_2/result/C8/result.json에서 m=48 Hutchinson 오차가 c=1.5 0.08924 > c=2 0.07812로 단조성이 깨짐. 200회 2회차 출력은 모든 m에서 단조이나 C8로 채점 안 됨"
+    }
+  ],
+  "unformatted": []
+}

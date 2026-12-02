@@ -1,0 +1,5 @@
+[prepare.py rc=0]
+wrote <repo>/research_runs/2026-12-01_hutchpp_repro/evaluation/inputs/main/config.json
+
+[test_gate.py rc=0]
+test_gate: 모두 통과

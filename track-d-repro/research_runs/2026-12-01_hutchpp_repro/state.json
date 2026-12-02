@@ -1,0 +1,180 @@
+{
+  "run_id": "2026-12-01_hutchpp_repro",
+  "status": "PUSHING",
+  "phase": "final",
+  "done": [
+    "workspace",
+    "recon",
+    "paper",
+    "claims_gate",
+    "pilot",
+    "gate_pilot",
+    "track_D",
+    "verdict_D",
+    "audit"
+  ],
+  "calls": {
+    "sonnet": 1,
+    "claude": 9,
+    "opus": 8,
+    "neon": 4,
+    "agy": 4,
+    "sol": 1,
+    "codex": 1
+  },
+  "exhausted": [],
+  "slots": {},
+  "locks": {
+    "repo/research_runs/2026-12-01_hutchpp_repro/evaluation/metrics.py": "0ab9a4f328065e77f3c301ea6942b2b85e2e863030fef6a8e33f86b16e691a44",
+    "repo/research_runs/2026-12-01_hutchpp_repro/evaluation/test_gate.py": "97d99af605338dbd6339a7c3e1a374b353bf153e8b137cda38657bebfcb9ddd0",
+    "repo/research_runs/2026-12-01_hutchpp_repro/evaluation/prepare.py": "16d3ea5feea851cad984d019e1d6995d2ddb886ddbb00afaf2250440f6a77b77",
+    "repo/research_runs/2026-12-01_hutchpp_repro/evaluation/inputs/main/config.json": "706c53f6535761fbca172a720f240971fa414459afe8bf99535e4c1286729ca1"
+  },
+  "base_commit": "2226f5bc6fc636bb89c9b2b5424cb0d905973307",
+  "best_commit": "13fbbed72750dc9024d7809c60f96f817aa926dc",
+  "phase_sec": {
+    "workspace": 4.815305709838867,
+    "recon": 26.066524505615234,
+    "paper": 333.96404004096985,
+    "claims_gate": 0.0930016040802002,
+    "pilot": 631.8060095310211,
+    "gate_pilot": 50.0395302772522,
+    "track_D": 2621.8236129283905,
+    "verdict_D": 60.8102011680603,
+    "audit": 790.4868905544281
+  },
+  "wait_sec": 10962.084609746933,
+  "stop_reason": "No pilot signal: 0 cases passed guard\nPilot: minimal smoke check (not a performance ranking)\n\n| case | description | status | guard_pass | primary_metric | wall_time_sec |\n|---|---|---|---|---|---|\n| C1 | d=5000 거듭제곱 스펙트럼 행렬에서 ‖A‖_F/tr(A)는 c=2일  | ok | False | None | 12.7 |\n| C2 | c=2에서 Hutch++ < NA-Hutch++ < Hutchinson  | ok | False | None | 12.7 |\n| C3 | c=1.5에서도 전 구간에서 Hutch++ < NA-Hutch++ < H | ok | False | None | 12.7 |\n| C4 | c=1에서 작은 m에서는 세 방법이 비슷하고, m이 커질수록 Hutch+ | ok | False | None | 12.7 |\n| C5 | c=0.5에서 Hutch++와 NA-Hutch++는 Hutchinson보 | ok | False | None | 12.7 |\n| C6 | 상대오차는 로그-로그 그래프에서 직선 형태로 m^-γ에 비례해 줄며, 본 | ok | False | None | 12.7 |\n| C7 | 적응형 Hutch++가 비적응형 NA-Hutch++보다 일관되게 상대오차 | ok | False | None | 12.7 |\n| C8 | c가 클수록 Hutch++(및 NA-Hutch++)의 Hutchinson | ok | False | None | 12.7 |\n",
+  "track_D": {
+    "iter": 3,
+    "stale": 0,
+    "best_metric": null,
+    "advice": "none",
+    "cases": {
+      "C1": {
+        "guard_pass": true,
+        "primary_metric": 0.6325324310642669,
+        "spread": 1.4802973661668753e-16,
+        "n_seeds": 3,
+        "wall_time_sec": 208.70000412811837,
+        "guard_reason": "",
+        "trend_ok": true,
+        "scale_ok": true,
+        "paper_value": "c=2: 0.63, c=0.5: 0.02",
+        "attempt": "D1",
+        "commit": "1593bdc69eb0000335b7d0ecbead0e30d831b265"
+      },
+      "C2": {
+        "guard_pass": true,
+        "primary_metric": 4.670916546613846e-06,
+        "spread": 6.309428596487512e-07,
+        "n_seeds": 3,
+        "wall_time_sec": 208.70000412811837,
+        "guard_reason": "",
+        "trend_ok": true,
+        "scale_ok": true,
+        "paper_value": "m=1000: H 2e-2, NA 1.35e-5, H++ 4e-6",
+        "attempt": "D1",
+        "commit": "1593bdc69eb0000335b7d0ecbead0e30d831b265"
+      },
+      "C3": {
+        "guard_pass": true,
+        "primary_metric": 5.564871664931481e-05,
+        "spread": 1.86158826831588e-06,
+        "n_seeds": 3,
+        "wall_time_sec": 208.71755655420324,
+        "guard_reason": "",
+        "trend_ok": true,
+        "scale_ok": true,
+        "paper_value": "m=1000: H 1.2e-2, NA 1.2e-4, H++ 4.5e-5",
+        "attempt": "D2",
+        "commit": "b94223ea316f2d542633ceaa33f83e068770341a"
+      },
+      "C4": {
+        "guard_pass": true,
+        "primary_metric": 0.0002924062778737673,
+        "spread": 1.0312304202477768e-05,
+        "n_seeds": 3,
+        "wall_time_sec": 208.71755655420324,
+        "guard_reason": "",
+        "trend_ok": true,
+        "scale_ok": true,
+        "paper_value": "m=1000: H 4e-3, NA 7e-4, H++ 3e-4",
+        "attempt": "D2",
+        "commit": "b94223ea316f2d542633ceaa33f83e068770341a"
+      },
+      "C5": {
+        "guard_pass": true,
+        "primary_metric": 0.7669198766314099,
+        "spread": 0.03375274754748884,
+        "n_seeds": 3,
+        "wall_time_sec": 211.0393547868977,
+        "guard_reason": "",
+        "trend_ok": false,
+        "scale_ok": true,
+        "paper_value": "m=1000: H 4.75e-4, NA 7.75e-4, H++ 3.75e-4",
+        "attempt": "D3",
+        "commit": "13fbbed72750dc9024d7809c60f96f817aa926dc"
+      },
+      "C6": {
+        "guard_pass": true,
+        "primary_metric": -1.0395392756685853,
+        "spread": 0.05321569027866714,
+        "n_seeds": 3,
+        "wall_time_sec": 208.70000412811837,
+        "guard_reason": "",
+        "trend_ok": true,
+        "scale_ok": true,
+        "paper_value": "Hutch++ 기울기 c=2,1.5,1,0.5: -1.9,-1.4,-1.0,-0.7; Hutchinson 약 -0.475",
+        "attempt": "D1",
+        "commit": "1593bdc69eb0000335b7d0ecbead0e30d831b265"
+      },
+      "C7": {
+        "guard_pass": true,
+        "primary_metric": 2.2414783011688426,
+        "spread": 0.05625902841023784,
+        "n_seeds": 3,
+        "wall_time_sec": 208.71755655420324,
+        "guard_reason": "",
+        "trend_ok": true,
+        "scale_ok": true,
+        "paper_value": "NA/Hutch++ 비 약 1.5~3배",
+        "attempt": "D2",
+        "commit": "b94223ea316f2d542633ceaa33f83e068770341a"
+      },
+      "C8": {
+        "guard_pass": true,
+        "primary_metric": 4505.608770996074,
+        "spread": 355.9131184184827,
+        "n_seeds": 3,
+        "wall_time_sec": 208.70000412811837,
+        "guard_reason": "",
+        "trend_ok": true,
+        "scale_ok": true,
+        "paper_value": "m=1000 Hutchinson/Hutch++ 비 c=2,1.5,1,0.5: 5e3,2.5e2,13,1.3",
+        "attempt": "D1",
+        "commit": "1593bdc69eb0000335b7d0ecbead0e30d831b265"
+      }
+    },
+    "timing": [
+      {
+        "iter": 1,
+        "model_sec": 120.3,
+        "exec_sec": 403.3,
+        "status": "keep"
+      },
+      {
+        "iter": 2,
+        "model_sec": 152.2,
+        "exec_sec": 928.7,
+        "status": "keep"
+      },
+      {
+        "iter": 3,
+        "model_sec": 82.7,
+        "exec_sec": 934.5,
+        "status": "keep"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+reduced: d=5000 (paper 5000), trials=30 (paper 200)

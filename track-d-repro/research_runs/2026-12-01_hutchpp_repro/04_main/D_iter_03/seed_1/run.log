@@ -1,0 +1,22 @@
+trial 0/200 1.0s
+trial 20/200 21.4s
+trial 40/200 42.0s
+trial 60/200 63.2s
+trial 80/200 84.2s
+trial 100/200 105.2s
+trial 120/200 126.0s
+trial 140/200 146.8s
+trial 160/200 167.5s
+trial 180/200 188.2s
+c=2.0 hutchinson: median m=12 1.821e-01, m=1008 1.972e-02
+c=1.5 hutchinson: median m=12 1.224e-01, m=1008 1.310e-02
+c=1.0 hutchinson: median m=12 3.888e-02, m=1008 3.830e-03
+c=0.5 hutchinson: median m=12 4.331e-03, m=1008 4.952e-04
+c=2.0 hutchpp: median m=12 2.614e-02, m=1008 4.342e-06
+c=1.5 hutchpp: median m=12 3.999e-02, m=1008 5.926e-05
+c=1.0 hutchpp: median m=12 3.157e-02, m=1008 3.005e-04
+c=0.5 hutchpp: median m=12 7.371e-03, m=1008 3.958e-04
+c=2.0 nahutchpp: median m=12 6.408e-02, m=1008 1.221e-05
+c=1.5 nahutchpp: median m=12 8.846e-02, m=1008 1.295e-04
+c=1.0 nahutchpp: median m=12 5.901e-02, m=1008 6.570e-04
+c=0.5 nahutchpp: median m=12 1.357e-02, m=1008 8.043e-04

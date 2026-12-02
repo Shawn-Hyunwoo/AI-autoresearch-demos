@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "wall_time_sec": 210.33841753005981,
+  "cases": {
+    "C5": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 0.7992060754260086,
+      "paper_value": "m=1000: H 4.75e-4, NA 7.75e-4, H++ 3.75e-4",
+      "trend_ok": false,
+      "scale_ok": true,
+      "note": "d=5000 trials=200 m=12..1008 H++/H at m_max",
+      "wall_time_sec": 210.33841753005981
+    }
+  },
+  "repaired": false
+}

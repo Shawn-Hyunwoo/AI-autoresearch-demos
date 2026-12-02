@@ -1,0 +1,87 @@
+{
+  "status": "ok",
+  "wall_time_sec": 230.0843398468569,
+  "cases": {
+    "C1": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 0.632532431064267,
+      "paper_value": "c=2: 0.63, c=0.5: 0.02",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=30 m=12..1008 c=0.5: 0.0215",
+      "wall_time_sec": 230.0843398468569
+    },
+    "C2": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 3.6364177339178113e-06,
+      "paper_value": "m=1000: H 2e-2, NA 1.35e-5, H++ 4e-6",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=30 m=12..1008",
+      "wall_time_sec": 230.0843398468569
+    },
+    "C3": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 4.98049414916048e-05,
+      "paper_value": "m=1000: H 1.2e-2, NA 1.2e-4, H++ 4.5e-5",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=30 m=12..1008",
+      "wall_time_sec": 230.0843398468569
+    },
+    "C4": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 0.0002580802053380064,
+      "paper_value": "m=1000: H 4e-3, NA 7e-4, H++ 3e-4",
+      "trend_ok": false,
+      "scale_ok": true,
+      "note": "d=5000 trials=30 m=12..1008",
+      "wall_time_sec": 230.0843398468569
+    },
+    "C5": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 0.9503682434949071,
+      "paper_value": "m=1000: H 4.75e-4, NA 7.75e-4, H++ 3.75e-4",
+      "trend_ok": false,
+      "scale_ok": true,
+      "note": "d=5000 trials=30 m=12..1008 H++/H at m_max",
+      "wall_time_sec": 230.0843398468569
+    },
+    "C6": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": -0.9353361099314134,
+      "paper_value": "Hutch++ 기울기 c=2,1.5,1,0.5: -1.9,-1.4,-1.0,-0.7; Hutchinson 약 -0.475",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=30 m=12..1008 slopes={\"hutchinson\": {\"2.0\": -0.51, \"1.5\": -0.57, \"1.0\": -0.49, \"0.5\": -0.4}, \"hutchpp\": {\"2.0\": -2.02, \"1.5\": -1.51, \"1.0\": -0.94, \"0.5\": -0.54}, \"nahutchpp\": {\"2.0\": -1.94, \"1.5\": -1.41, \"1.0\": -1.04, \"0.5\": -0.7}}",
+      "wall_time_sec": 230.0843398468569
+    },
+    "C7": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 2.2998371640181454,
+      "paper_value": "NA/Hutch++ 비 약 1.5~3배",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=30 m=12..1008 NA/H++ 기하평균",
+      "wall_time_sec": 230.0843398468569
+    },
+    "C8": {
+      "guard_pass": true,
+      "guard_reason": "파일 있음, 값 유한, matvec 예산 일치",
+      "primary_metric": 5143.999174941214,
+      "paper_value": "m=1000 Hutchinson/Hutch++ 비 c=2,1.5,1,0.5: 5e3,2.5e2,13,1.3",
+      "trend_ok": true,
+      "scale_ok": true,
+      "note": "d=5000 trials=30 m=12..1008 H/H++ at c=2, m_max",
+      "wall_time_sec": 230.0843398468569
+    }
+  },
+  "repaired": false
+}
