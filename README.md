@@ -4,7 +4,7 @@ Public end-to-end demo runs produced by [AI-autoresearch](https://github.com/Sha
 
 Each folder on `main` holds an intentionally simple starting baseline. Each completed run lives on its own `autoresearch/<track>` branch so you can inspect the exact diff against `main`, every controller-scored `results.tsv` and `score.json`, rival-vendor audits (`05_audit.md`, `05_audit/fatal.json`), and the final verified report (`06_report.md`).
 
-> Note: Large regenerable binary array dumps (`*.npz`) are omitted from this public demo repository to keep clone size light. Every source file, evaluation script (`prepare.py`, `metrics.py`, `run_bench.sh`, `test_gate.py`), lock manifest (`lock.json`), score record, audit, and report is preserved verbatim.
+> Note: Large regenerable binary array dumps (`*.npz`) and paper PDF/extracted full-text files are omitted from this public demo repository to keep clone size light and respect paper licenses. Every source file, evaluation script (`prepare.py`, `metrics.py`, `run_bench.sh`, `test_gate.py`), lock manifest (`lock.json`), score record, audit, and report is preserved verbatim.
 
 ## Demo Runs
 
@@ -24,7 +24,7 @@ Each folder on `main` holds an intentionally simple starting baseline. Each comp
 
 - `main` 브랜치에는 각 트랙의 단순한 출발 코드가 폴더별로 들어 있습니다.
 - 실행이 끝난 결과는 `autoresearch/<track>` 브랜치에 커밋 하나로 남깁니다. 위 표의 `Compare` 링크를 누르면 원본 코드에서 무엇이 어떻게 바뀌었는지, `results.tsv`, 최종 확인 표, 타사 모델 감사 지적(`05_audit.md`, `fatal.json`), 최종 보고서(`06_report.md`)를 바로 확인할 수 있습니다.
-- 저장소 용량을 가볍게 유지하기 위해 재생성 가능한 `.npz` 바이너리 결과 배열만 제외했고, 모든 소스 코드, 평가 스크립트, 점수 JSON, 감사 기록, 보고서는 원문 그대로 보관했습니다.
+- 저장소 용량을 가볍게 유지하고 논문 라이선스를 존중하기 위해 재생성 가능한 `.npz` 바이너리 결과 배열과 논문 PDF 및 추출 원문 텍스트만 제외했고, 모든 소스 코드, 평가 스크립트, 점수 JSON, 감사 기록, 보고서는 원문 그대로 보관했습니다.
 
 ## Links
 
